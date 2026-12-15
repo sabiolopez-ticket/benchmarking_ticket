@@ -1,0 +1,1549 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Benchmarking — Panorama de benefícios corporativos</title>
+<meta name="description" content="Análise do mercado de benefícios corporativos, comparativo de funcionalidades e design da experiência.">
+<link rel="icon" href="logoticket.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=tooltips-claros">
+<script src="portfolio-data.js?v=ticket-transporte" defer></script>
+<script src="portfolio.js?v=capacidade-executiva-2" defer></script>
+<script src="functional-map-data.js?v=criterios-carteira-aproximacao" defer></script>
+<script src="functional-map.js?v=criterios-de-beneficios" defer></script>
+<script src="public-experience-data.js?v=ticket-edenred" defer></script>
+<script src="access-experience-data.js?v=ticket-edenred" defer></script>
+<script src="orders-experience-data.js?v=ticket-edenred" defer></script>
+<script src="reports-experience-data.js?v=ticket-edenred" defer></script>
+<script src="public-experience.js?v=matrizes-de-experiencia" defer></script>
+<script src="order-journey-data.js?v=ticket-edenred" defer></script>
+<script src="order-journey.js?v=ajustes-janela-estreita" defer></script>
+<script src="design-patterns.js" defer></script>
+<script src="deck.js?v=navegacao-de-experiencia" defer></script>
+</head>
+<body>
+<svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="icon-panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></symbol><symbol id="icon-capa" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></symbol><symbol id="icon-executiva" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 9h2m4 0h2M8 15h2m4 0h2"/></symbol><symbol id="icon-mercado" viewBox="0 0 24 24"><path d="M4 4v16h17M8 16v-3m5 3V9m5 7V6"/></symbol><symbol id="icon-experiencia" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14 6h4m3 0h3"/></symbol><symbol id="icon-foguete" viewBox="0 0 24 24">
+  <path d="M12 17l-5-5c2.7-5.6 7.7-9 14-9 0 6.3-3.4 11.3-9 14Z"/>
+  <path d="M7 12 3 13l1.5-4 4.8-1.3M12 17l-1 4 4-1.5 1.3-4.8M7.5 16.5c-2.8.1-4.4 2.1-4.5 4.5 2.4-.1 4.4-1.7 4.5-4.5Z"/>
+  <circle cx="15.8" cy="8.2" r="1.5"/>
+</symbol><symbol id="icon-metodo" viewBox="0 0 24 24"><path d="M9 5h11M9 12h11M9 19h11M4 5h.01M4 12h.01M4 19h.01"/></symbol><symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol><symbol id="icon-escopo-beneficios" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18m-14 5h4"/></symbol><symbol id="icon-escopo-mobilidade" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 10h14m-11 8v3m8-3v3m-7-7h.01m6.99 0h.01"/></symbol><symbol id="icon-escopo-rh" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2m1-16a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></symbol><symbol id="icon-escopo-despesas" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6m-6 4h3"/></symbol>
+<symbol id="icon-empresa-pequena" viewBox="0 0 24 24">
+  <path d="M3 20h18M5 20V9h14v11M9 20v-4h6v4M8 12h2m4 0h2"/>
+</symbol>
+<symbol id="icon-empresa-grande" viewBox="0 0 24 24">
+  <path d="M2 21h20M4 21V4h9v17m0-11h7v11M7 8h3m-3 4h3m-3 4h3m6-2h1m-1 3h1"/>
+</symbol>
+<symbol id="icon-consulta" viewBox="0 0 24 24">
+  <path d="M18 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h7M8 7h5m-5 4h2"/>
+  <circle cx="16" cy="14" r="3.5"/>
+  <path d="m18.5 16.5 3 3"/>
+</symbol>
+<symbol id="icon-processo" viewBox="0 0 24 24">
+  <circle cx="6" cy="5" r="2"/>
+  <circle cx="18" cy="12" r="2"/>
+  <circle cx="6" cy="19" r="2"/>
+  <path d="M8 5h4a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2m0 0a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2H8"/>
+</symbol>
+</svg>
+<header class="top">
+  <a href="#capa" class="brand"><img src="logoticket.svg" width="76" height="24" alt="Ticket Edenred"><span>Panorama de benefícios corporativos</span></a>
+  <div class="top-actions">
+    <button class="button menu-toggle" type="button" id="toggle-menu" aria-controls="chapter-menu" aria-expanded="false">Menu</button>
+  </div>
+  <form class="site-search" id="search" role="search" aria-label="Apresentação">
+    <label class="visually-hidden" for="query">Buscar na apresentação</label>
+    <div class="search-field">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input type="search" id="query" placeholder="Buscar na apresentação" autocomplete="off" aria-controls="search-results">
+    </div>
+    <div class="search-panel" id="search-results" hidden>
+      <ul class="search-list"></ul>
+    </div>
+    <span id="search-count" class="visually-hidden" role="status" aria-atomic="true"></span>
+  </form>
+</header>
+<div class="layout">
+  <div class="nav-backdrop" aria-hidden="true" hidden></div>
+  <nav class="rail" id="chapter-menu" aria-labelledby="chapter-label">
+<div class="rail-header">
+  <h2 id="chapter-label"><a href="#capa">Apresentação</a></h2>
+  <button type="button" class="rail-control rail-toggle" id="rail-toggle" aria-controls="chapter-links" aria-expanded="true" aria-label="Recolher navegação" title="Recolher navegação"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-panel"/></svg></button>
+  <button type="button" class="rail-control rail-close" id="rail-close" aria-label="Fechar menu"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-close"/></svg></button>
+</div>
+<ul class="nav-level nav-level-0" id="chapter-links">
+<li>
+<div class="nav-row"><a href="#capa"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-capa"/></svg><span class="nav-label">Sobre o projeto</span></a>
+<button type="button" class="nav-disclosure" aria-label="Subseções de Sobre o projeto" aria-controls="nav-sobre-projeto" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-1" id="nav-sobre-projeto" hidden>
+<li><div class="nav-row"><a href="#sobre-estudo">Sobre o estudo</a></div></li>
+<li><div class="nav-row"><a href="#escopo-estudo">Escopo do estudo</a></div></li>
+</ul>
+</li>
+<li class="nav-group-start">
+<div class="nav-row"><a href="#executiva-capa"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-mercado"/></svg><span class="nav-label">Análise do benchmark</span></a>
+<button type="button" class="nav-disclosure" aria-label="Subseções da Análise do benchmark" aria-expanded="false" aria-controls="nav-executiva"></button>
+</div>
+<ul class="nav-level nav-level-1" id="nav-executiva" hidden>
+<li><div class="nav-row"><a href="#executiva">Proposta de valor</a></div></li>
+<li>
+<div class="nav-row"><a href="#executiva-portfolio">Portfólio</a>
+<button type="button" class="nav-disclosure" aria-label="Subseções de Portfólio" aria-expanded="false" aria-controls="nav-portfolio"></button>
+</div>
+<ul class="nav-level nav-level-2" id="nav-portfolio" hidden>
+<li><div class="nav-row"><a href="#executiva-beneficios">Gestão de benefícios</a></div></li>
+<li><div class="nav-row"><a href="#executiva-mobilidade">Mobilidade</a></div></li>
+<li><div class="nav-row"><a href="#executiva-rh">Sistemas de RH</a></div></li>
+<li><div class="nav-row"><a href="#executiva-despesas">Gestão de despesas</a></div></li>
+</ul>
+</li>
+<li><div class="nav-row"><a href="#executiva-capacidade">Capacidade de entrega</a></div></li>
+<li><div class="nav-row"><a href="#executiva-experiencia">Experiência e design</a></div></li>
+<li><div class="nav-row"><a href="#executiva-conclusoes">Principais conclusões</a></div></li>
+</ul>
+</li>
+<li class="nav-group-start">
+<div class="nav-row"><a href="#futuro"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-foguete"/></svg><span class="nav-label">Oportunidades de evolução</span></a>
+<button type="button" class="nav-disclosure" aria-label="Subseções de Oportunidades de evolução" aria-controls="nav-futuro" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-1" id="nav-futuro" hidden>
+<li><div class="nav-row"><a href="#futuro-arquitetura">Arquitetura e navegação</a></div></li>
+<li><div class="nav-row"><a href="#futuro-orientacao">Ativação contínua</a></div></li>
+<li><div class="nav-row"><a href="#futuro-pedidos-multi-cnpj">Operações em escala</a></div></li>
+<li><div class="nav-row"><a href="#futuro-rotinas-rh">Rotinas do RH</a></div></li>
+<li><div class="nav-row"><a href="#futuro-beneficios-despesas">Conexão entre soluções</a></div></li>
+</ul>
+</li>
+<li class="nav-group-start">
+<div class="nav-row"><a href="#mercado"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-consulta"/></svg><span class="nav-label">Consulta ao benchmark</span></a>
+<button type="button" class="nav-disclosure" aria-label="Subseções de Consulta ao benchmark" aria-controls="nav-mercado" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-1" id="nav-mercado" hidden>
+<li>
+<div class="nav-row"><a href="#comparativo-beneficios">Comparativo de funcionalidades</a>
+<button type="button" class="nav-disclosure" aria-label="Páginas de Comparativo de funcionalidades" aria-controls="nav-comparativo" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-2" id="nav-comparativo" hidden></ul>
+</li>
+<li><div class="nav-row"><a href="#jornada-de-pedido">Jornada de pedido</a></div></li>
+<li>
+<div class="nav-row"><a href="#experiencia-nao-logada">Design da experiência</a>
+<button type="button" class="nav-disclosure" aria-label="Páginas de Design da experiência" aria-controls="nav-experiencia" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-2" id="nav-experiencia" hidden>
+<li><div class="nav-row"><a href="#experiencia-nao-logada">Experiência não logada</a></div></li>
+<li><div class="nav-row"><a href="#login-mfa-suporte">Login, MFA e suporte</a></div></li>
+<li><div class="nav-row"><a href="#pedidos-beneficios">Pedidos</a></div></li>
+<li><div class="nav-row"><a href="#relatorios-beneficios">Relatórios</a></div></li>
+<li><div class="nav-row"><a href="#abordagens-de-design">Abordagens de design</a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="nav-group-start">
+<div class="nav-row"><a href="#metodo"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-processo"/></svg><span class="nav-label">Metodologia e processo</span></a>
+<button type="button" class="nav-disclosure" aria-label="Subseções de Metodologia e processo" aria-controls="nav-metodo" aria-expanded="false"></button>
+</div>
+<ul class="nav-level nav-level-1" id="nav-metodo" hidden>
+<li><div class="nav-row"><a href="#processo-benchmark">Como funciona</a></div></li>
+<li><div class="nav-row"><a href="#metodologia-estudo">Como este estudo foi feito</a></div></li>
+<li><div class="nav-row"><a href="#solicitar-benchmark">Como solicitar</a></div></li>
+<li><div class="nav-row"><a href="#responsaveis-projeto">Responsáveis pelo projeto</a></div></li>
+</ul>
+</li>
+</ul>
+</nav>
+  <main class="workspace" id="conteudo">
+    <div class="deck">
+<section class="slide cover project" id="capa" aria-labelledby="title-capa">
+<div class="project-cover-brand"><img src="logoticket.svg" width="323" height="102" alt="Ticket Edenred"></div>
+<p class="kicker">Benchmarking · Novembro de 2026</p>
+<h1 id="title-capa" tabindex="-1">Panorama das soluções de gestão de benefícios corporativos.</h1>
+<p class="lead">O que o mercado oferece, onde a Ticket Edenred está e que escolhas essa diferença ajuda a tomar.</p>
+<div class="cover-extra cover-note" hidden>
+<p class="cover-note-label" id="previsto-projeto">Neste capítulo</p>
+<ul role="list" aria-labelledby="previsto-projeto">
+<li><a href="#sobre-estudo">Sobre o estudo</a></li>
+<li><a href="#escopo-estudo">Escopo do estudo</a></li>
+</ul>
+</div>
+</section>
+<section class="slide" id="sobre-estudo" aria-labelledby="title-sobre-estudo">
+<header class="slide-header">
+<h2 id="title-sobre-estudo" tabindex="-1">Sobre o estudo</h2>
+<p class="lead">Este é o primeiro estudo do serviço de benchmarking da equipe de Design da Ticket Edenred. Nesta etapa, mapeamos o mercado brasileiro de benefícios corporativos para orientar as próximas investigações de Produto e Design.</p>
+</header>
+<div class="executive-findings executive-findings-trio study-questions">
+<article class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-mercado"/></svg></div>
+<header class="executive-finding-heading">
+<span>Portfólio na Análise do benchmark</span>
+<h3>Como as empresas organizam seu portfólio de soluções?</h3>
+</header>
+</article>
+<article class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-executiva"/></svg></div>
+<header class="executive-finding-heading">
+<span>Comparativo de funcionalidades</span>
+<h3>Quais funcionalidades as soluções oferecem e o que varia entre elas?</h3>
+</header>
+</article>
+<article class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-experiencia"/></svg></div>
+<header class="executive-finding-heading">
+<span>Design da experiência</span>
+<h3>Que escolhas de design moldam a jornada de pedido?</h3>
+</header>
+</article>
+</div>
+<section class="study-guide" aria-labelledby="study-guide-title">
+<h3 id="study-guide-title">Como ler o benchmark</h3>
+<p>Leia em sequência ou vá direto ao tema que quer consultar.</p>
+<dl>
+<div>
+<dt><a href="#executiva-capa">Análise do benchmark</a></dt>
+<dd>Sintetiza os principais achados sobre as soluções e a experiência nos portais, a posição da Ticket Edenred e as decisões que a comparação ajuda a orientar.</dd>
+</div>
+<div>
+<dt><a href="#futuro">Oportunidades de evolução</a></dt>
+<dd>Reúne cinco oportunidades que a equipe de Design identificou para simplificar a gestão de benefícios, apoiar operações em escala e ampliar as soluções do portal.</dd>
+</div>
+<div>
+<dt><a href="#mercado">Consulta ao benchmark</a></dt>
+<dd>Volte às matrizes de funcionalidades e ao mapeamento da experiência sempre que precisar comparar ofertas ou consultar como o RH realiza uma tarefa no portal.</dd>
+</div>
+<div>
+<dt><a href="#metodo">Metodologia e processo</a></dt>
+<dd>Explica como funciona o serviço de Design, como este estudo foi feito e como solicitar um novo benchmark.</dd>
+</div>
+</dl>
+</section>
+</section>
+<section class="slide" id="escopo-estudo" aria-labelledby="title-escopo-estudo">
+<header class="slide-header">
+<h2 id="title-escopo-estudo" tabindex="-1">Escopo do estudo</h2>
+<p class="lead">O estudo compara as soluções de oito empresas no Brasil e reúne os fluxos mapeados em seus portais de benefícios.</p>
+<div class="study-context">
+<dl class="study-scope">
+<div><dt>Período</dt><dd>agosto a novembro de 2026</dd></div>
+</dl>
+<details class="study-period">
+<summary>Detalhes do período</summary>
+<dl class="study-timeline">
+<div><dt>Agosto e setembro</dt><dd>Coleta e mapeamento</dd></div>
+<div><dt>Outubro</dt><dd>Análise e documentação</dd></div>
+<div><dt>Novembro</dt><dd>Apresentação dos resultados</dd></div>
+</dl>
+</details>
+</div>
+</header>
+<div>
+<h3 class="study-group-title" id="study-incumbents">Incumbentes</h3>
+<ul class="study-brands" role="list" aria-labelledby="study-incumbents">
+<li class="study-brand">
+<img src="./logos/ticket.png" width="98" height="51" alt="">
+<strong>Ticket Edenred</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=17-26" aria-label="Ver jornada no Figma — Ticket Edenred">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/alelo.png" width="98" height="51" alt="">
+<strong>Alelo</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=52-42" aria-label="Ver jornada no Figma — Alelo">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/vr.png" width="98" height="51" alt="">
+<strong>VR</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=104-62" aria-label="Ver jornada no Figma — VR">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/pluxee.png" width="98" height="51" alt="">
+<strong>Pluxee</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=101-51" aria-label="Ver jornada no Figma — Pluxee">Ver jornada no Figma</a>
+</li>
+</ul>
+<h3 class="study-group-title" id="study-insurgents">Insurgentes</h3>
+<ul class="study-brands" role="list" aria-labelledby="study-insurgents">
+<li class="study-brand">
+<img src="./logos/caju.png" width="98" height="51" alt="">
+<strong>Caju</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=0-1" aria-label="Ver jornada no Figma — Caju">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/ifood.png" width="98" height="51" alt="">
+<strong>iFood Benefícios</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=104-61" aria-label="Ver jornada no Figma — iFood Benefícios">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/flash.png" width="98" height="51" alt="">
+<strong>Flash</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=32-11" aria-label="Ver jornada no Figma — Flash">Ver jornada no Figma</a>
+</li>
+<li class="study-brand">
+<img src="./logos/swile.png" width="98" height="51" alt="">
+<strong>Swile</strong>
+<a href="https://www.figma.com/design/xxZkTjhWnCIwrEc81k7GFK/Fluxos-de-contrata%C3%A7%C3%A3o----Cart%C3%B5es-de-benef%C3%ADcios?node-id=95-14" aria-label="Ver jornada no Figma — Swile">Ver jornada no Figma</a>
+</li>
+</ul>
+</div>
+</section>
+<section class="slide cover chapter-cover" id="executiva-capa" aria-labelledby="title-executiva-capa">
+<div class="cover-content">
+<h2 id="title-executiva-capa" tabindex="-1">Análise do benchmark</h2>
+<p class="lead">O que o benchmark revela sobre como as marcas se posicionam, o que oferecem, como entregam suas soluções e que experiência dão ao RH no primeiro pedido. Veja onde a Ticket Edenred se destaca e quais diferenças merecem atenção de Produto e Design.</p>
+<div class="cover-extra cover-note">
+<p class="cover-note-label" id="previsto-executiva">Neste capítulo</p>
+<ul role="list" aria-labelledby="previsto-executiva">
+<li><a href="#executiva">Proposta de valor</a></li>
+<li><a href="#executiva-portfolio">Portfólio</a></li>
+<li><a href="#executiva-capacidade">Capacidade de entrega</a></li>
+<li><a href="#executiva-experiencia">Experiência e design</a></li>
+<li><a href="#executiva-conclusoes">Principais conclusões</a></li>
+</ul>
+</div>
+</div>
+<div class="cover-art" aria-hidden="true"><svg class="cover-icon" viewBox="0 0 24 24" focusable="false"><use href="#icon-mercado"/></svg></div>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva" aria-labelledby="title-executiva">
+<header class="slide-header">
+<h2 id="title-executiva" tabindex="-1">Que valor as marcas prometem?</h2>
+<p class="lead">Analisamos a promessa mais enfatizada pelas marcas nas páginas públicas e nos materiais comerciais.</p>
+</header>
+
+<div class="executive-findings executive-findings-trio">
+<section class="executive-finding" aria-labelledby="executive-promise-benefits">
+<span class="executive-finding-icon" aria-hidden="true"><svg class="nav-icon" focusable="false"><use href="#icon-escopo-beneficios"/></svg></span>
+<h3 id="executive-promise-benefits">Simplificar a gestão de benefícios</h3>
+<div class="executive-finding-content">
+<p>Cartão e portal sustentam a gestão. A Ticket Edenred destaca a simplicidade, e a Alelo, a escolha do pacote.</p>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas">
+<li class="offer-tag incumbent executive-promise-ticket"><strong>Ticket Edenred</strong><span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Alelo<span class="visually-hidden">, incumbente</span></li>
+</ul>
+</div>
+</section>
+<section class="executive-finding" aria-labelledby="executive-promise-operations">
+<span class="executive-finding-icon" aria-hidden="true"><svg class="nav-icon" focusable="false"><use href="#icon-metodo"/></svg></span>
+<h3 id="executive-promise-operations">Reduzir o trabalho operacional do RH</h3>
+<div class="executive-finding-content">
+<p>A VR destaca rotinas de pessoal. Caju e Flash reúnem benefícios, pessoas e despesas na plataforma.</p>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas">
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+</section>
+<section class="executive-finding" aria-labelledby="executive-promise-employee">
+<span class="executive-finding-icon" aria-hidden="true"><svg class="nav-icon" focusable="false"><use href="#icon-escopo-rh"/></svg></span>
+<h3 id="executive-promise-employee">Dar mais valor no dia a dia do colaborador</h3>
+<div class="executive-finding-content">
+<p>A Pluxee destaca a escolha entre carteiras. O iFood enfatiza vantagens no delivery, e a Swile combina flexibilidade e descontos.</p>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas">
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">iFood Benefícios<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Swile<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+</section>
+</div>
+<section class="executive-segmentation-map" aria-labelledby="executive-segmentation-title">
+<header>
+<h3 id="executive-segmentation-title">Com quais públicos as marcas conversam diretamente?</h3>
+<p>Segmentação observada nas páginas públicas de aquisição. Verificamos quais marcas se dirigem explicitamente a empresas de um porte específico.</p>
+</header>
+<div class="executive-segment-grid">
+<section class="executive-segment-panel executive-segment-card" aria-labelledby="executive-segment-small">
+<h4 id="executive-segment-small"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-empresa-pequena"/></svg>Pequenas empresas</h4>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas com páginas dedicadas a pequenas empresas">
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</section>
+<section class="executive-segment-panel executive-segment-card" aria-labelledby="executive-segment-large">
+<h4 id="executive-segment-large"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-empresa-grande"/></svg>Grandes empresas</h4>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas com páginas dedicadas a grandes empresas">
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</section>
+<section class="executive-segment-panel executive-segment-band" aria-labelledby="executive-segment-broad">
+<h4 id="executive-segment-broad">Mensagem ampla</h4>
+<ul class="executive-promise-brands" role="list" aria-label="Marcas com mensagem ampla nas páginas analisadas">
+<li class="offer-tag incumbent executive-promise-ticket"><strong>Ticket Edenred</strong><span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Alelo<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">iFood Benefícios<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Swile<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</section>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="executive-promise-takeaway">
+<h3 id="executive-promise-takeaway">Ticket Edenred e Alelo são as únicas com posicionamento focado exclusivamente em benefícios</h3>
+<p>As duas marcas se aproximam pela promessa de simplificar essa gestão. As demais dão mais destaque à redução do trabalho do RH ou ao valor para o colaborador.</p>
+</section>
+
+<details class="evidence-details">
+<summary>Ver critérios e exemplos</summary>
+<div class="evidence-details-content">
+<p>A classificação considera a promessa mais enfatizada por cada marca. Uma mesma marca pode destacar outras promessas em páginas de produto ou para públicos específicos.</p>
+<p>A classificação usa a pesquisa de posicionamento de 29 de outubro de 2026, com checagem dirigida das páginas públicas em 27 de novembro. Essas páginas documentam a oferta e as rotinas divulgadas. Ganho de produtividade e integração de ponta a ponta exigem evidência do fluxo, da passagem de dados ou de resultados de uso.</p>
+<p>Pequenas e grandes empresas indicam páginas dedicadas observadas no recorte. Uma marca pode aparecer nos dois portes. Mensagem ampla descreve a apresentação comercial observada na home ou na entrada de aquisição.</p>
+<dl>
+<div><dt>Pluxee e Caju</dt><dd>As duas têm páginas para pequenas, médias e grandes empresas. A Pluxee também segmenta por tipo de organização. A Caju distingue planos para PMEs e grandes empresas.</dd></div>
+<div><dt>Flash</dt><dd>Tem uma página dedicada a pequenas empresas.</dd></div>
+<div><dt>VR</dt><dd>Apresenta uma oferta ampla e usa faixas de colaboradores no formulário para qualificar o contato comercial.</dd></div>
+</dl>
+<p><a href="#experiencia-nao-logada">Ver evidências de segmentação por marca</a></p>
+</div>
+</details>
+</section>
+<section class="slide executive" id="executiva-portfolio" aria-labelledby="title-executiva-portfolio">
+<header class="slide-header">
+<h2 id="title-executiva-portfolio" tabindex="-1">O que as marcas oferecem?</h2>
+<p class="lead">Os portfólios das oito empresas analisadas se concentram em quatro frentes: gestão de benefícios, mobilidade, sistemas de RH e gestão de despesas. O mapeamento mostra em quais frentes cada empresa atua, quais soluções formam a base comum do mercado e onde as ofertas se ampliam.</p>
+</header>
+
+<div class="executive-portfolio-map">
+<p class="executive-portfolio-scroll-hint">Deslize para ver todas as marcas.</p>
+<div class="executive-portfolio-bands" role="region" aria-label="Comparação de marcas por frente" tabindex="0">
+<section class="executive-portfolio-band" aria-labelledby="executive-portfolio-core">
+<div class="executive-portfolio-reading">
+<h3 id="executive-portfolio-core">Base comum</h3>
+<p>Todas as empresas analisadas oferecem gestão de benefícios e alguma solução de mobilidade.</p>
+</div>
+<div class="executive-portfolio-chart">
+<div class="executive-portfolio-row">
+<div class="executive-portfolio-row-heading">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg>
+<h4><a href="#executiva-beneficios">Gestão de benefícios</a></h4>
+</div>
+<ul class="executive-promise-brands executive-portfolio-brands" role="list" aria-label="Marcas em gestão de benefícios">
+<li class="offer-tag incumbent">Ticket Edenred<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Alelo<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">iFood Benefícios<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Swile<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+<div class="executive-portfolio-row">
+<div class="executive-portfolio-row-heading">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-mobilidade"/></svg>
+<h4><a href="#executiva-mobilidade">Mobilidade</a></h4>
+</div>
+<ul class="executive-promise-brands executive-portfolio-brands" role="list" aria-label="Marcas em mobilidade">
+<li class="offer-tag incumbent">Ticket Edenred<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Alelo<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">iFood Benefícios<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Swile<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="executive-portfolio-band" aria-labelledby="executive-portfolio-expansion">
+<div class="executive-portfolio-reading">
+<h3 id="executive-portfolio-expansion">Frentes de expansão</h3>
+<p>Sistemas de RH e despesas gerais ampliam a atuação além dos benefícios e da mobilidade. A combinação dessas frentes varia por empresa.</p>
+</div>
+<div class="executive-portfolio-chart">
+<div class="executive-portfolio-row">
+<div class="executive-portfolio-row-heading">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg>
+<h4><a href="#executiva-rh">Sistemas de RH</a></h4>
+</div>
+<ul class="executive-promise-brands executive-portfolio-brands" role="list" aria-label="Marcas em sistemas de rh">
+<li class="offer-tag incumbent">Ticket Edenred<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Pluxee<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+<div class="executive-portfolio-row">
+<div class="executive-portfolio-row-heading">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-despesas"/></svg>
+<h4><a href="#executiva-despesas">Gestão de despesas</a></h4>
+</div>
+<ul class="executive-promise-brands executive-portfolio-brands" role="list" aria-label="Marcas em despesas gerais">
+<li class="offer-tag incumbent">Ticket Edenred<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">Alelo<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag incumbent">VR<span class="visually-hidden">, incumbente</span></li>
+<li class="offer-tag insurgent">Caju<span class="visually-hidden">, insurgente</span></li>
+<li class="offer-tag insurgent">Flash<span class="visually-hidden">, insurgente</span></li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+<details class="evidence-details">
+<summary>Ver critérios de contagem</summary>
+<div class="evidence-details-content">
+<p>O recorte reúne oito empresas no Brasil, com ofertas observadas até 23 de novembro de 2026. Contamos cada empresa uma vez por solução. Em mobilidade, basta uma modalidade documentada. Em sistemas de RH, conta ao menos uma rotina, inclusive via parceiro. Em despesas gerais, conta uma oferta vigente da própria empresa ou de seu grupo.</p>
+<p>Benefícios inclui cartões e gestão de pedidos. Mobilidade inclui vale-transporte, saldos de deslocamento e frotas. Sistemas de RH cobre rotinas como admissão, ponto e férias. Despesas cobre pagamentos corporativos, aprovações e reembolsos.</p>
+<p>A oferta de RH da Alelo estava em avaliação. O RH+ do iFood Benefícios tinha formulário de interesse e disponibilidade comercial a confirmar. As integrações da Swile apoiavam a gestão de benefícios. Em despesas, foram documentadas frotas na Pluxee, parceria do iFood Benefícios com a Espresso e uma prova de conceito da Swile no Brasil reportada pela Bloomberg Línea.</p>
+</div>
+</details>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executive-portfolio-insight-title">
+<h3 id="executive-portfolio-insight-title">Sistemas de RH e despesas diferenciam as ofertas</h3>
+<p>Gestão de benefícios e mobilidade são a base comum das oito marcas. O espaço para diferenciação aparece em sistemas de RH e gestão de despesas. Cada uma dessas frentes reúne cinco marcas, e quatro delas atuam nas duas.</p>
+<p><strong>Caju e Flash</strong> são as únicas insurgentes com oferta nas duas frentes. Entre as incumbentes, <strong>Ticket Edenred e VR</strong> também cobrem ambas. Alelo aparece em despesas e Pluxee, em sistemas de RH.</p>
+</section>
+</section>
+<section class="slide executive executive-reading" id="executiva-capacidade" aria-labelledby="title-executiva-capacidade">
+<header class="slide-header">
+<h2 id="title-executiva-capacidade" tabindex="-1">Qual é a capacidade de entrega de cada empresa?</h2>
+<p class="lead">Comparamos as empresas em cada frente do portfólio. A <strong>amplitude</strong> mostra quantos tipos de solução a empresa oferece. A <strong>autonomia</strong> indica quanto da operação ela controla diretamente ou por meio do grupo. A <strong>integração</strong> mostra como dados e tarefas passam de uma etapa ou sistema para outro.</p>
+</header>
+
+<div class="portfolio-map">
+<div class="table-wrap portfolio-table-wrap" tabindex="0" role="region" aria-labelledby="portfolio-caption">
+<table class="portfolio-matrix">
+<caption id="portfolio-caption" class="visually-hidden">Avaliação em estrelas por empresa e frente</caption>
+<thead id="portfolio-columns"></thead>
+<tbody id="portfolio-rows"></tbody>
+</table>
+</div>
+<section id="portfolio-detail" class="portfolio-detail" aria-labelledby="portfolio-detail-title" hidden>
+<header class="portfolio-detail-header">
+<h3 id="portfolio-detail-title" tabindex="-1"></h3>
+<button type="button" class="button" id="portfolio-detail-close">Fechar detalhes</button>
+</header>
+<div id="portfolio-detail-content"></div>
+</section>
+</div>
+<div class="executive-capacity-map">
+<div class="executive-findings executive-findings-pairs">
+<section class="executive-finding" aria-labelledby="executive-capacity-benefits">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg>
+</div>
+<header class="executive-finding-heading">
+<h3 id="executive-capacity-benefits">Benefícios corporativos</h3>
+</header>
+<p>As oito marcas atingem três estrelas e cobrem alimentação e refeição, multibenefícios e premiação. A capacidade de entrega segue um padrão comum no recorte, com a mesma pontuação para todas.</p>
+</section>
+<section class="executive-finding" aria-labelledby="executive-capacity-mobility">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-mobilidade"/></svg>
+</div>
+<header class="executive-finding-heading">
+<h3 id="executive-capacity-mobility">Mobilidade</h3>
+</header>
+<p>Ticket Edenred, VR e Pluxee alcançam três estrelas. Ticket Edenred e Pluxee cobrem as quatro famílias avaliadas. A VR cobre três e tem nota máxima em autonomia.</p>
+</section>
+<section class="executive-finding" aria-labelledby="executive-capacity-hr">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg>
+</div>
+<header class="executive-finding-heading">
+<h3 id="executive-capacity-hr">Sistemas de RH</h3>
+</header>
+<p>A Flash é a única marca com três estrelas. Cobre cinco das seis famílias avaliadas: recrutamento, admissão, administração de pessoal, ponto e desempenho.</p>
+</section>
+<section class="executive-finding" aria-labelledby="executive-capacity-expenses">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-despesas"/></svg>
+</div>
+<header class="executive-finding-heading">
+<h3 id="executive-capacity-expenses">Gestão de despesas</h3>
+</header>
+<p>Flash, VR e Caju alcançam três estrelas. Flash e VR cobrem as quatro famílias avaliadas. A Caju cobre três e tem a mesma nota de integração da Flash.</p>
+</section>
+</div>
+</div>
+
+<details class="evidence-details">
+<summary><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>Como avaliamos a capacidade de entrega</summary>
+<div class="evidence-details-content">
+<h3>Base da avaliação</h3>
+<p>Comparamos oito empresas no Brasil nas quatro frentes do estudo. A base é a calibração preliminar v1.2 do Mapa de Capacidade Estratégica, de 27 de novembro de 2026, com 32 avaliações e 136 registros por família.</p>
+<p><strong>Atualização de contexto da Ticket Edenred.</strong> Na nova oferta em arranjo aberto, o cartão será Mastercard via Swap e o RH fará a gestão na plataforma da Swap. A avaliação de novembro é a referência para as notas exibidas. Na próxima revisão de autonomia e integração, vale confirmar quem opera emissão e regras do cartão e quais dados circulam entre as plataformas.</p>
+<h3>O que cada critério mede</h3>
+<p><strong>Amplitude (40%).</strong> Mede a variedade da oferta em cada frente. Definimos as mesmas famílias de soluções para todas as marcas e dividimos o número de famílias identificadas pelo total da frente. Em mobilidade, por exemplo, cobrimos vale-transporte, mobilidade flexível, abastecimento e frota. A amplitude tem o maior peso porque estabelece o que a empresa consegue cobrir.</p>
+<p><strong>Autonomia (35%).</strong> Mede quanto controle a empresa tem sobre a operação. Esse critério ajuda a distinguir uma solução operada pela própria empresa de uma oferta cuja entrega depende de um parceiro. A escala vai de 0 para revenda a 4 para controle próprio, do grupo ou de uma aquisição incorporada. Parceria ou white-label recebe 1 e controle compartilhado recebe 2. Quando a empresa ou o grupo opera a solução central, o controle próprio pode ser registrado como inferência. A análise considera o papel da infraestrutura de pagamentos na operação.</p>
+<p><strong>Integração (25%).</strong> Mede quanto as soluções trocam dados e dão continuidade às tarefas. O critério ajuda a identificar, por exemplo, se um cadastro alimenta um pedido e se o status retorna ao sistema de origem. A escala vai de 0 a 4 conforme o nível demonstrado de conexão. Login comum, navegação compartilhada e cartão único contam como indícios parciais.</p>
+<h3>Como a pontuação foi calculada</h3>
+<p>A nota vai de 0 a 100. Somamos a proporção de famílias identificadas multiplicada por 40, a nota de autonomia dividida por 4 e multiplicada por 35, e a nota de integração dividida por 4 e multiplicada por 25.</p>
+<p>A régua de autonomia e integração considera as famílias identificadas. Nesta calibração, o cálculo usa as estimativas da planilha por empresa e frente. O detalhe de cada célula mostra essas estimativas, as ofertas identificadas e o que ainda precisa de confirmação.</p>
+<h3>O que as estrelas representam</h3>
+<ul>
+<li><strong>3 estrelas.</strong> Pelo menos 75 pontos, cobertura de 75% ou mais e autonomia de pelo menos 2,5 em 4.</li>
+<li><strong>2 estrelas.</strong> Pelo menos 40 pontos quando algum requisito da faixa de 3 estrelas fica abaixo do mínimo.</li>
+<li><strong>1 estrela.</strong> Menos de 40 pontos com oferta identificada.</li>
+<li><strong>0 estrela.</strong> Ausência confirmada. O sinal <strong>-</strong> indica evidência insuficiente para classificar.</li>
+</ul>
+<p>Selecione as estrelas ou o sinal <strong>-</strong> para abrir a avaliação da empresa naquela frente. Em telas estreitas, deslize a tabela na horizontal.</p>
+<h3>Referências do portfólio</h3>
+<p>As fontes abaixo sustentam o contexto comercial. A atribuição por família permanece indicada nos detalhes de cada avaliação.</p>
+<dl class="portfolio-evidence">
+<div><dt>Ticket Edenred</dt><dd>Ticket Alimentação, Refeição e Multibenefícios • Ticket Conecta e DIMEP • Empresarial Edenred • Saldo Mobilidade, Ticket Transporte e Ticket Log<br>Ticket Conecta e DIMEP · Empresarial Edenred · Aquisição em vale-transporte</dd></div>
+<div><dt>Alelo</dt><dd>Alelo Tudo e cartões de benefícios • Plataforma RH • Alelo Despesas • Auxílios Alelo, Alelo VT e Veloe Go<br>Plataforma RH · Alelo Despesas e Naip</dd></div>
+<div><dt>VR</dt><dd>VR Benefícios • RH Digital (Pontomais) • VExpenses • Mobilidade VR, Vale-auto, VT e VExpenses<br>Incorporação da Pontomais · Aquisição da VExpenses</dd></div>
+<div><dt>Pluxee</dt><dd>Pluxee Alimentação, Refeição e Multibenefícios • Pluxee Pontotel • Sodexo Multi • Carteira Mobilidade, VT e Pluxee Frota<br>Pluxee Pontotel · Pluxee Frota</dd></div>
+<div><dt>Caju</dt><dd>Caju Benefícios • Caju Pessoas • Caju Despesas • Saldos Mobilidade e VT, abastecimento em Despesas<br>Caju Pessoas · Caju Despesas</dd></div>
+<div><dt>Flash</dt><dd>Flash Benefícios • Flash Pessoas e FolhaCerta • Flash Despesas • Categorias Mobilidade e VT, combustível e veículos em Despesas<br>Plataforma Flash · Aquisição da FolhaCerta</dd></div>
+<div><dt>iFood Benefícios</dt><dd>Cartão iFood Benefícios • RH+ • Espresso • Saldo Mobilidade<br>RH+ · Catálogo de parceiros. O catálogo lista Espresso em despesas, Factorial em RH e Beneo em vale-transporte. Vigência e operação das parcerias a confirmar.</dd></div>
+<div><dt>Swile</dt><dd>Swile Benefícios • Integrações com sistemas de RH • Despesas e viagens • Saldos Mobilidade e Combustível<br>Integrações Swile · Mobilidade</dd></div>
+</dl>
+
+</div>
+</details>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva-beneficios" aria-labelledby="title-executiva-beneficios">
+<header class="slide-header">
+<h2 id="title-executiva-beneficios" tabindex="-1">Gestão de benefícios</h2>
+<p class="lead">Comparamos a oferta de benefícios e a operação de pedidos nos portais de oito marcas. O recorte também inclui como esses portais incorporam benefícios de outros fornecedores.</p>
+</header>
+
+<div class="executive-findings executive-findings-trio">
+<section class="executive-finding" aria-labelledby="executive-benefits-common">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Base comum</span>
+<h3 id="executive-benefits-common">Produto e operação seguem um padrão de mercado</h3>
+</header>
+<p>As oito marcas oferecem as mesmas sete categorias de benefícios, com regras de saldo que variam por produto. Na operação, a montagem e o envio dos pedidos seguem uma lógica semelhante entre os portais.</p>
+</section>
+
+<section class="executive-benefits-external" aria-labelledby="executive-benefits-external">
+<header class="executive-benefits-external-heading">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg>
+</div>
+<div class="executive-finding-heading">
+<span>Benefícios de outros fornecedores</span>
+<h3 id="executive-benefits-external">Dois portais se destacam na gestão de benefícios externos</h3>
+</div>
+</header>
+<section class="executive-benefits-example" aria-labelledby="executive-benefits-flash">
+<h4 class="offer-tag insurgent" id="executive-benefits-flash">Flash</h4>
+<p>O RH pode cadastrar benefícios de fornecedores que já usa e incluí-los na mesma política de elegibilidade dos benefícios Flash. O Copiloto lê o PDF de um benefício externo e preenche o cadastro para revisão do RH.</p>
+</section>
+<section class="executive-benefits-example" aria-labelledby="executive-benefits-caju">
+<h4 class="offer-tag insurgent" id="executive-benefits-caju">Caju</h4>
+<p>O Hub de Benefícios, em beta, reúne benefícios próprios e de parceiros. O cadastro de fornecedores já contratados e a configuração da elegibilidade seguem a confirmar.</p>
+</section>
+</section>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executive-benefits-ticket">
+<span class="executive-takeaway-label">Implicações para a Ticket Edenred</span>
+<h3 id="executive-benefits-ticket">Validar para quais clientes a gestão de benefícios externos gera valor</h3>
+<p>Cartão, categorias e pedidos já estão próximos do padrão observado. Vale identificar quais clientes contratam benefícios de vários fornecedores e em quais rotinas reuni-los no Portal Ticket pouparia trabalho ao RH.</p>
+<p><strong>Nova oferta da Ticket Edenred.</strong> O arranjo aberto passará de Elo para Mastercard via Swap, com gestão do RH na plataforma da Swap. O arranjo fechado, na rede própria da Ticket Edenred, segue no Portal Ticket. <a href="#comparativo-beneficiario">Consultar bandeira e rede por produto</a>.</p>
+</section>
+
+<details class="evidence-details">
+<summary>Ver critérios e fontes</summary>
+<div class="evidence-details-content">
+<p>O recorte compara oito marcas no Brasil. As sete categorias de portfólio comuns são alimentação, refeição, mobilidade, saúde e bem-estar, home office, cultura e premiação. A disponibilidade no cartão depende do produto contratado. Na Ticket Edenred, a oferta multibenefícios convive com produtos separados.</p>
+<p>O pedido por upload inclui os modelos de planilha ou arquivo documentados para cada marca. Na Flash, as fontes confirmam cadastro e atribuição de benefícios externos por política de elegibilidade. Pagamento ao fornecedor e conciliação de faturas seguem a confirmar.</p>
+<ul>
+<li><a href="#comparativo-beneficios">Matriz de Gestão de Benefícios</a></li>
+<li><a href="https://flashapp.com.br/novidades-de-produto/central-de-beneficios">Central de Benefícios e Copiloto Flash</a> e <a href="https://faq.flashapp.com.br/kb/guide/pt-BR/como-criar-e-ativar-uma-politica-de-beneficios-nKFjKKUMeh/Steps/5268112">políticas de benefícios na Flash</a></li>
+<li><a href="https://www.caju.com.br/solucoes/servicos">Hub de Benefícios Caju</a> e <a href="https://www.caju.com.br/planos">planos da Caju</a></li>
+</ul>
+</div>
+</details>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva-mobilidade" aria-labelledby="title-executiva-mobilidade">
+<header class="slide-header">
+<h2 id="title-executiva-mobilidade" tabindex="-1">Mobilidade</h2>
+<p class="lead">Comparamos como as oito marcas organizam suas ofertas de deslocamento individual, gestão de frotas e vale-transporte.</p>
+</header>
+
+<div class="executive-findings executive-findings-trio">
+<section class="executive-finding" aria-labelledby="mobility-individual-finding">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Deslocamento individual</span>
+<h3 id="mobility-individual-finding">Deslocamento individual é uma oferta comum</h3>
+</header>
+<div class="executive-finding-content">
+<p>As oito marcas oferecem alguma forma de custear o deslocamento individual. Na Ticket Edenred, Pluxee, Caju e Flash, isso aparece como carteira ou categoria no pacote de benefícios.</p>
+<p>Alelo e Swile também oferecem opções específicas de combustível. O que o saldo cobre varia por produto.</p>
+</div>
+</section>
+
+<section class="executive-finding" aria-labelledby="mobility-fleet-finding">
+<div class="executive-finding-icon">
+<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h11v11H3zM14 9h4l3 4v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Gestão de frotas</span>
+<h3 id="mobility-fleet-finding">Frotas têm duas estratégias de oferta</h3>
+</header>
+<div class="executive-finding-content">
+<p>VR/VExpenses, Caju e Flash incluem o controle de abastecimento nas suas plataformas de despesas, com diferentes níveis de controle por veículo. Nesse formato, a empresa pode acompanhar o gasto com combustível junto com as demais despesas da operação.</p>
+<p>Ticket Edenred, Alelo/Veloe Go e Pluxee têm produtos voltados à operação da frota. Conforme a oferta, a gestão inclui serviços como manutenção e pedágio.</p>
+</div>
+</section>
+
+<section class="executive-finding" aria-labelledby="mobility-vt-finding">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-mobilidade"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Vale-transporte</span>
+<h3 id="mobility-vt-finding">A gestão de VT ajusta recargas ou recupera créditos</h3>
+</header>
+<div class="executive-finding-content">
+<p>Ticket Edenred, VR, Alelo e Pluxee centralizam a compra com as operadoras para o RH. Em Caju, Flash, iFood Benefícios e Swile, o colaborador pode iniciar a recarga conforme a oferta e a localidade.</p>
+<p>A <strong>Gestão Inteligente do Ticket Transporte</strong> ajusta a compra à necessidade estimada de cada colaborador. VR e Alelo também oferecem ajustes para a próxima recarga. A Pluxee permite complementar o saldo na compra ou recuperar créditos elegíveis depois do uso.</p>
+</div>
+</section>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executiva-mobilidade-conclusao">
+<h3 id="executiva-mobilidade-conclusao">A Ticket Edenred tem ampla cobertura em mobilidade</h3>
+<p>Ticket Edenred e Pluxee cobrem as quatro famílias avaliadas: vale-transporte, mobilidade flexível, abastecimento e frota. No abastecimento, a comparação mostra duas formas de organizar a operação. Uma dá ao gestor da frota controle sobre os gastos por veículo. A outra permite ao Financeiro acompanhar o combustível junto às demais despesas. As evidências ainda deixam em aberto como essas duas rotinas se conectam nas ofertas da Ticket Edenred.</p>
+</section>
+
+<details class="evidence-details">
+<summary>Ver critérios e fontes</summary>
+<div class="evidence-details-content">
+<p>A comparação usa as ofertas documentadas no Brasil no período do benchmark. A recorrência de um formato mostra o que as marcas têm em comum no recorte. A evolução desse formato ao longo do tempo e sua relevância por perfil de cliente ainda precisam ser verificadas.</p>
+<p>No VT, Ticket Edenred, VR, Alelo e Pluxee oferecem compra centralizada. Caju e Flash oferecem categorias dedicadas. iFood e Swile documentam recargas com saldo de Mobilidade conforme a operadora ou localidade. Vale-transporte e mobilidade flexível têm condições de uso próprias.</p>
+<p>No Ticket Transporte, a Gestão Inteligente ajusta o valor da compra à necessidade estimada de cada colaborador. A Ticket Edenred fala em créditos que sobram e em acompanhar a diferença entre o contratado e o utilizado. A documentação pública consultada deixa em aberto como o saldo é obtido e considerado por operadora.</p>
+<p>O Crédito Certo da VR identifica créditos não usados e calcula a próxima recarga. A Recarga Certa da Alelo avalia o saldo antes da nova compra. A Pluxee documenta duas abordagens: considerar o saldo na compra, com a Recarga Econômica, e recuperar créditos elegíveis depois do uso, com a Recarga Inteligente.</p>
+<p>Em frotas, VR/VExpenses, Flash e Caju cobrem partes do controle de abastecimento. Pluxee Frota configura regras por veículo. Edenred Mobilidade e Veloe Go/Frota+ incluem também manutenção, pedágio e telemetria. A tag de estacionamento e pedágio da Edenred tem contratação separada do Saldo Mobilidade.</p>
+<p><strong>Atualização de 14/12/2026.</strong> A Edenred Taggy, da Edenred Mobilidade, anunciou com a Mastercard o MobbyPay. O motorista cadastra a placa e um cartão de crédito no app para pagar automaticamente pela leitura da placa, sem adesivo. O serviço começou nos pedágios free flow da CSG, no Rio Grande do Sul, e atende estacionamentos credenciados. A Tag Edenred usa adesivo e aceita recarga com Ticket Car. O uso do Saldo Mobilidade do Multibenefícios para esses pagamentos segue a validar.</p>
+<ul>
+<li><a href="#comparativo-mobilidade">Matriz de Mobilidade</a></li>
+<li><a href="https://www.ticket.com.br/contratar-ticket/mobilidade/">Saldo Mobilidade da Ticket Edenred</a>, <a href="https://www.edenredmobilidade.com.br/pedagio/">Gestão de Pedágio da Edenred Mobilidade</a> e <a href="https://edenred.taggy.com.br/">Tag Edenred</a></li>
+<li><a href="https://play.google.com/store/apps/details?gl=BR&amp;hl=pt-BR&amp;id=br.com.mobby.mobbypay">MobbyPay no Google Play</a> e <a href="https://exame.com/invest/mercados/mastercard-entra-no-pedagio-free-flow-com-app-que-cobra-a-tarifa-pela-placa/">anúncio da parceria e cobertura inicial</a></li>
+<li><a href="https://www.ticket.com.br/faq/cartoes-ticket-rh-empresas/como-funciona-o-pagamento-do-ticket-transporte-pros-colaboradores/">Gestão Inteligente do Ticket Transporte</a>, <a href="https://www.vr.com.br/vale-transporte">Crédito Certo da VR</a>, <a href="https://www.alelo.com.br/empresas/gestao-alelo-vale-transporte">Recarga Certa da Alelo</a> e <a href="https://www.pluxee.com.br/helpcenter/clientes/diferenca-recarga-economica-recarga-inteligente-vt/">Recarga Econômica e Inteligente da Pluxee</a></li>
+<li><a href="https://produtos.caju.com.br/transporte-caju">Transporte Caju</a>, <a href="https://faq.flashapp.com.br/kb/guide/pt-BR/como-e-onde-utilizar-meu-saldo-de-vale-transporte-NhRpHgnYSP/Steps/5256060">VT Flash</a> e <a href="https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/decreto/d10854.htm">regulamentação do vale-transporte</a></li>
+<li><a href="https://www.edenredmobilidade.com.br/gestao-frotas-gohub/">Edenred GoHub</a>, <a href="https://www.vibraenergia.com.br/frota-mais">Frota+ da Vibra e Veloe Go</a> e <a href="https://www.pluxee.com.br/produtos/pluxee-frota/">Pluxee Frota</a></li>
+<li><a href="https://vexpenses.com.br/produtos/gestao-combustivel">Gestão de Combustível da VExpenses</a>, <a href="https://faq.flashapp.com.br/kb/guide/pt-BR/o-que-e-a-gestao-de-combustivel-e-veiculos-3XlGUfNrrD/Steps/5810025">Gestão de Combustível e Veículos da Flash</a> e <a href="https://www.caju.com.br/plataforma/despesas">Caju Despesas</a></li>
+</ul>
+</div>
+</details>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva-rh" aria-labelledby="title-executiva-rh">
+<header class="slide-header">
+<h2 id="title-executiva-rh" tabindex="-1">Sistemas de RH</h2>
+<p class="lead">Comparamos quatro frentes nas oito marcas: rotinas de departamento pessoal, ponto e jornada, recrutamento e desenvolvimento, e integração com folha e benefícios.</p>
+</header>
+
+<div class="executive-findings executive-findings-pairs">
+<section class="executive-finding" aria-labelledby="executiva-rh-rotinas">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Rotinas de departamento pessoal</span>
+<h3 id="executiva-rh-rotinas">As rotinas centrais se parecem, com diferenças na cobertura</h3>
+</header>
+<p>VR, Caju e Flash documentam admissão, férias e holerites. A VR oferece pré-cadastro em lote e reaproveita o cadastro da admissão no pedido de benefícios. Caju e Flash ampliam a cobertura com fluxos e checklists de desligamento. O Conecta da Ticket Edenred cobre férias e licenças.</p>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-rh-ponto">
+<div class="executive-finding-icon">
+<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5l3 2"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Ponto e jornada</span>
+<h3 id="executiva-rh-ponto">Quatro marcas cobrem a rotina de ponto, duas via parceiros</h3>
+</header>
+<p>VR, Flash, Ticket Edenred e Pluxee documentam da marcação ao fechamento do ponto. VR e Flash incluem a rotina em seus sistemas de RH. Ticket Edenred e Pluxee entregam via DIMEP e Pontotel, respectivamente. O escopo por plano e a integração com a folha ainda precisam de validação.</p>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-rh-desenvolvimento">
+<div class="executive-finding-icon">
+<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10.5 12 6l9 4.5-9 4.5zM7 12.5V17c2.5 2 7.5 2 10 0v-4.5M21 10.5v5"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Recrutamento e desenvolvimento</span>
+<h3 id="executiva-rh-desenvolvimento">A Flash amplia a cobertura e conecta seleção à admissão</h3>
+</header>
+<p>A Flash é a única das oito marcas com recrutamento, treinamento e avaliação de desempenho documentados. Os dados do candidato aprovado passam para a admissão digital. Treinamento e avaliação ampliam a cobertura para etapas após a contratação.</p>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-rh-integracao">
+<div class="executive-finding-icon">
+<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13.5l4-3M8 16.5l-1.5 1.5a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0M16 7.5l1.5-1.5a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0" transform="translate(1 0) scale(.92 1)"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Folha e integração</span>
+<h3 id="executiva-rh-integracao">A integração com benefícios avança até etapas diferentes</h3>
+</header>
+<p>VR, Alelo, Flash e Swile documentam o reaproveitamento de cadastro. A VR leva o cadastro ao pedido de benefícios de alimentação no RH Digital. A Alelo envia dados e valores de carga por API. A Flash documenta confirmação e pagamento, com aprovação na plataforma para FlashCash. A Swile recebe pedidos pelo TOTVS RM e devolve o status. O processamento completo da folha ainda precisa de validação.</p>
+</section>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executiva-rh-conclusao">
+<span class="executive-takeaway-label">Implicações para a Ticket Edenred</span>
+<h3 id="executiva-rh-conclusao">Entender para quem os sistemas de RH têm valor</h3>
+<p>Sistemas de RH são uma frente de expansão em cinco das oito marcas analisadas. Para a Ticket Edenred, vale investigar quais perfis de cliente veem valor em uma oferta de RH e como os sistemas que já usam influenciam essa percepção.</p>
+</section>
+
+<details class="evidence-details">
+<summary>Ver critérios e fontes</summary>
+<div class="evidence-details-content">
+<p>O recorte compara oito marcas no Brasil. A leitura de oferta considera soluções próprias, do grupo e de parceiros com escopo documentado. A Plataforma RH da Alelo aparece em pesquisa, e a disponibilidade comercial do RH+ do iFood segue a confirmar.</p>
+<p>Registrar demissão, distribuir holerites, exportar eventos de ponto e fechar a folha são operações distintas. Na Ticket Edenred, o alcance técnico da conexão entre cadastro e pedido ainda precisa ser confirmado por produto e perfil de acesso.</p>
+<ul>
+<li><a href="#comparativo-sistemas-rh">Matriz de Sistemas de RH</a></li>
+<li><a href="https://www.ticket.com.br/contratar-ticket/gestao-e-engajamento/">Ticket Conecta e DIMEP</a> e <a href="https://www.pluxee.com.br/produtos/controle-de-ponto-pluxee-pontotel/">Pluxee Pontotel</a></li>
+<li><a href="https://materiais.vr.com.br/central-de-ajuda/integracao-com-a-vr-beneficios/">VR RH Digital e benefícios</a>, <a href="https://materiais.vr.com.br/central-de-ajuda/exportacao-para-folha-de-pagamento/">exportação de eventos da VR</a> e <a href="https://materiais.vr.com.br/central-de-ajuda/modulo-holerite-como-importar-e-distribuir-os-holerites/">holerites na VR</a></li>
+<li><a href="https://www.caju.com.br/plataforma/pessoas">Caju Pessoas</a>, <a href="https://flashapp.com.br/sistema-de-rh">sistema de RH da Flash</a> e <a href="https://faq.flashapp.com.br/kb/guide/pt-BR/como-vincular-as-verbas-do-cliente-no-folhaflash-Nt2eDMmIps/Steps/5813656">exportação de verbas no FolhaFlash</a></li>
+<li><a href="https://www.alelo.com.br/plataforma-rh">Plataforma RH em pesquisa na Alelo</a>, <a href="https://developers.alelo.com.br/myapps/apis-catalogue/s5mvf6cazkp9ieybg4vyf94w">API Alelo</a>, <a href="https://contrate-beneficios.ifood.com.br/ferramentas-rh-mais">iFood RH+</a> e <a href="https://centraldeatendimento.totvs.com/hc/pt-br/articles/56892340918675-RH-RM-RHU-Integra%C3%A7%C3%A3o-de-funcion%C3%A1rios-e-Integra%C3%A7%C3%A3o-de-Pedidos-do-RM-x-Swile">integração Swile e TOTVS RM</a></li>
+</ul>
+</div>
+</details>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva-despesas" aria-labelledby="title-executiva-despesas">
+<header class="slide-header">
+<h2 id="title-executiva-despesas" tabindex="-1">Gestão de despesas</h2>
+<p class="lead">Comparamos como oito marcas ajudam empresas a controlar gastos corporativos, da liberação de verba à prestação de contas, ao reembolso e ao fechamento financeiro.</p>
+</header>
+
+<div class="executive-findings executive-findings-trio">
+<section class="executive-finding" aria-labelledby="executiva-despesas-mercado">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-mercado"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Cartões e adiantamentos</span>
+<h3 id="executiva-despesas-mercado">Cartão com limite é a base mais comum</h3>
+</header>
+<p>Cinco das oito marcas oferecem cartão corporativo de uso geral com controle de saldo ou limite. A oferta vai além do cartão quando permite adiantar verba por prazo, como na VExpenses e na Caju. Na Caju, é possível configurar a devolução do saldo não usado.</p>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-despesas-comum">
+<div class="executive-finding-icon">
+<svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-despesas"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Comprovantes e aprovação</span>
+<h3 id="executiva-despesas-comum">Quatro ofertas conectam comprovante e aprovação</h3>
+</header>
+<p>Empresarial Edenred, VExpenses, Caju e Flash documentam o envio de comprovantes e a aprovação da despesa. A Flash automatiza a leitura do comprovante enviado por WhatsApp e sinaliza divergências de valor, data ou estabelecimento.</p>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-despesas-automacao">
+<div class="executive-finding-icon">
+<svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3.5h7l4 4V20H7zM14 3.5V8h4m-8 6 2 2 4-4"/></svg>
+</div>
+<header class="executive-finding-heading">
+<span>Reembolso e fechamento</span>
+<h3 id="executiva-despesas-automacao">A automação do fechamento já chega ao ERP</h3>
+</header>
+<p>Depois da aprovação, a Caju permite pagar reembolsos em lote. VExpenses e Flash enviam despesas aprovadas ao ERP em integrações documentadas. A VExpenses também recebe a confirmação de pagamento via Omie ou Conta Azul.</p>
+</section>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executiva-despesas-ticket">
+<span class="executive-takeaway-label">Implicações para a Ticket Edenred</span>
+<h3 id="executiva-despesas-ticket">Validar o que vale automatizar após a aprovação</h3>
+<p>O Empresarial Edenred já cobre limites, comprovantes e aprovação. Vale investigar quais clientes ganhariam mais com pagamento de reembolsos em lote ou integração com o ERP. Para avaliar essa oportunidade, ainda é preciso confirmar o que a oferta atual já cobre nessas etapas.</p>
+</section>
+
+<details class="evidence-details">
+<summary>Ver critérios, comparativo e fontes</summary>
+<div class="evidence-details-content">
+<p>O recorte compara oito marcas no Brasil e inclui as ofertas do grupo. Os cartões de uso geral identificados são Empresarial Edenred, Alelo Despesas, VExpenses, Caju e Flash. A contagem de prestação de contas exige evidência de envio de comprovante e aprovação.</p>
+<p>Adiantamento é a liberação de verba antes do gasto. Reembolso é a devolução de uma despesa já paga pelo colaborador. A Caju documenta pagamento em lote. Plano e configuração podem afetar o que cada integração com ERP executa.</p>
+<ul>
+<li><a href="#comparativo-despesas">Matriz de despesas corporativas</a></li>
+<li><a href="https://www.edenredpay.com.br/produto/empresarial-edenred">Empresarial Edenred</a> e <a href="https://www.alelo.com.br/empresas/solucoes-de-pagamentos">Alelo Despesas</a></li>
+<li><a href="https://www.caju.com.br/plataforma/despesas">Caju Despesas</a>, <a href="https://flashapp.com.br/gestao-de-despesas/cartao-corporativo">Cartão corporativo Flash</a> e <a href="https://vexpenses.com.br/">VExpenses</a></li>
+</ul>
+</div>
+</details>
+</section>
+<section class="slide executive executive-solution executive-reading" id="executiva-experiencia" aria-labelledby="title-executiva-experiencia">
+<header class="slide-header">
+<h2 id="title-executiva-experiencia" tabindex="-1">Experiência e design</h2>
+<p class="lead">O primeiro pedido dá uma base comum para comparar os portais. À medida que eles reúnem mais soluções, a experiência se diferencia pela forma como o RH encontra cada uma e recebe orientação para começar a usá-la.</p>
+</header>
+
+<div class="executive-findings executive-findings-trio">
+<section class="executive-finding" aria-labelledby="executiva-experiencia-operacao">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg></div>
+<header class="executive-finding-heading">
+<span>Primeiro pedido</span>
+<h3 id="executiva-experiencia-operacao">A jornada do primeiro pedido segue um padrão</h3>
+</header>
+<div class="executive-finding-content">
+<p>Nos fluxos observados, incumbentes e insurgentes seguem uma sequência parecida. As diferenças aparecem nas modalidades de pedido, na ordem de algumas etapas e nas orientações para avançar.</p>
+</div>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-experiencia-interface">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-experiencia"/></svg></div>
+<header class="executive-finding-heading">
+<span>Arquitetura e interface</span>
+<h3 id="executiva-experiencia-interface">O portal único precisa acomodar mais soluções</h3>
+</header>
+<div class="executive-finding-content">
+<p>À medida que o portfólio cresce, a navegação precisa dar acesso a cada solução e às rotinas que elas compartilham. Entre os insurgentes, Caju e Flash combinam módulos de produto com áreas comuns. O iFood Benefícios dá visibilidade a soluções adicionais, como o Colab+, dentro do portal.</p>
+</div>
+</section>
+
+<section class="executive-finding" aria-labelledby="executiva-experiencia-ativacao">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-metodo"/></svg></div>
+<header class="executive-finding-heading">
+<span>Onboarding e ativação</span>
+<h3 id="executiva-experiencia-ativacao">A orientação acompanha a adoção de novos recursos</h3>
+</header>
+<div class="executive-finding-content">
+<p>A necessidade de orientação reaparece quando o RH começa a usar um novo recurso. A Caju oferece ajuda junto às funcionalidades, a Flash distingue etapas obrigatórias e opcionais na preparação da conta e o iFood Benefícios orienta a habilitação de um benefício adicional até a primeira recarga.</p>
+</div>
+</section>
+</div>
+
+<section class="executive-takeaway" aria-labelledby="executiva-experiencia-ticket">
+<h3 id="executiva-experiencia-ticket">Como o Portal Ticket pode acompanhar a expansão das soluções?</h3>
+<p>À medida que o portal incorporar novas soluções, como o RH vai encontrá-las e saber qual é o próximo passo para começar a usar cada uma? A resposta orienta a organização do menu e o momento de guiar o RH na ativação.</p>
+<p>As jornadas da Ticket Edenred nesta análise foram observadas no Portal Ticket. No lançamento do arranjo aberto Mastercard via Swap, o RH fará a gestão na plataforma da Swap. A jornada do novo produto será comparada quando houver evidências do primeiro acesso, da emissão de cartões e do pedido de crédito.</p>
+</section>
+<details class="evidence-details">
+<summary>Ver recorte e fontes</summary>
+<div class="evidence-details-content">
+<p>Os quatro insurgentes concentram os acessos principais na lateral. Ticket Edenred e Alelo usam o topo, enquanto VR e Pluxee combinam topo e lateral. Nas telas observadas, Ticket Edenred, VR e Pluxee dão destaque ao título para situar a tarefa. Caju, iFood Benefícios e Swile dão mais espaço a dados e controles.</p>
+<p>Design e pedido foram analisados em oito portais de benefícios no Brasil. Os sete concorrentes analisados oferecem acesso à ajuda na home. A cobertura varia por tela, produto e condição de acesso. Alelo e Flash dão destaque a instruções em recortes específicos, o que aproxima as duas marcas na hierarquia visual. A Alelo também documenta orientação para adotar um recurso, com um passo a passo para entrega descentralizada. As telas mostram onde a orientação aparece. O efeito sobre a conclusão das tarefas e a autonomia de quem já usa o portal segue como hipótese.</p>
+<ul>
+<li><a href="#escopo-estudo">Escopo e fluxos no Figma</a></li>
+<li><a href="#abordagens-de-design">Abordagens de design</a>, <a href="#login-mfa-suporte">chegada e suporte</a> e <a href="#jornada-de-pedido">jornada de pedido</a></li>
+<li><a href="#comparativo-beneficios">Gestão de múltiplos CNPJs</a> e <a href="#relatorios-beneficios">relatórios</a></li>
+</ul>
+</div>
+</details>
+</section>
+
+<section class="slide executive executive-solution executive-reading" id="executiva-conclusoes" aria-labelledby="title-executiva-conclusoes">
+<header class="slide-header">
+<h2 id="title-executiva-conclusoes" tabindex="-1">Principais conclusões</h2>
+</header>
+
+<div class="conclusion-story">
+<section class="conclusion-row" aria-labelledby="executiva-conclusoes-posicionamento">
+<h3 id="executiva-conclusoes-posicionamento">Que valor as marcas prometem?</h3>
+<div class="opportunity-section">
+<p>Na comunicação analisada, Ticket Edenred e Alelo são as únicas marcas que concentram a promessa na gestão de benefícios. VR, Caju e Flash enfatizam a redução do trabalho do RH, com uma proposta que abrange mais rotinas. Pluxee, iFood Benefícios e Swile destacam o que muda para o colaborador, como a escolha de carteiras, vantagens no delivery ou flexibilidade de uso.</p>
+</div>
+</section>
+
+<section class="conclusion-row" aria-labelledby="executiva-conclusoes-portfolio">
+<h3 id="executiva-conclusoes-portfolio">O que as marcas oferecem na prática?</h3>
+<div class="opportunity-section">
+<p>Ao olhar o portfólio, encontramos gestão de benefícios e alguma solução de mobilidade nas oito marcas. A expansão aparece em sistemas de RH e gestão de despesas. As quatro incumbentes atuam em pelo menos uma dessas frentes. Entre elas, Ticket Edenred e VR cobrem as duas. Entre as insurgentes, Caju e Flash são as únicas com ofertas nas duas frentes. O próprio portfólio da Ticket Edenred, portanto, já alcança rotinas além do foco da sua comunicação.</p>
+</div>
+</section>
+
+<section class="conclusion-row" aria-labelledby="executiva-conclusoes-entrega">
+<h3 id="executiva-conclusoes-entrega">Quais marcas têm mais força em cada frente?</h3>
+<div class="opportunity-section">
+<p><strong>Benefícios e mobilidade.</strong> Em benefícios, as oito marcas têm a mesma pontuação no mapa. Em mobilidade, a Ticket Edenred está entre as ofertas mais fortes. Ela e a Pluxee cobrem as quatro famílias avaliadas, e a VR alcança a mesma faixa com três famílias e nota máxima em autonomia.</p>
+<p><strong>Sistemas de RH e despesas.</strong> A Flash é a única com três estrelas em sistemas de RH, enquanto a Ticket Edenred tem presença mais pontual, com controle de ponto via parceria. Em despesas, Flash, VR e Caju estão na faixa mais alta. A Ticket Edenred cobre três das quatro famílias, com integração menos evidenciada nessa frente.</p>
+</div>
+</section>
+
+<section class="conclusion-row" aria-labelledby="executiva-conclusoes-experiencia">
+<h3 id="executiva-conclusoes-experiencia">Onde as experiências dos portais mais se diferenciam?</h3>
+<div class="opportunity-section">
+<p><strong>Primeiro pedido.</strong> A jornada segue um padrão entre as marcas. Há pequenas variações nos modelos de pedido e na ordem das etapas, e a experiência geral continua parecida. No recorte analisado, há pouca diferenciação nesse fluxo.</p>
+<p><strong>Portal único.</strong> Com a expansão do portfólio, a navegação precisa dar acesso a cada solução e manter as rotinas compartilhadas fáceis de encontrar. Caju e Flash mostram formas de organizar módulos e áreas comuns. O iFood Benefícios dá visibilidade a soluções adicionais no portal. Na Ticket Edenred, a gestão do arranjo aberto Mastercard via Swap será feita na plataforma da Swap. A gestão do arranjo fechado segue no Portal Ticket.</p>
+<p><strong>Onboarding e adoção.</strong> À medida que novas soluções chegam ao Portal Ticket, como ajudar o RH a encontrá-las e entender o próximo passo para começar a usar cada uma?</p>
+</div>
+</section>
+</div>
+</section>
+
+<section class="slide cover chapter-cover" id="futuro" aria-labelledby="title-futuro">
+<div class="cover-content">
+<h2 id="title-futuro" tabindex="-1">Oportunidades de evolução</h2>
+<p class="lead">A comparação das ofertas e das jornadas dos portais de benefícios aponta cinco oportunidades para a Ticket Edenred simplificar a gestão de benefícios hoje, apoiar operações em escala e preparar o portal para incorporar novas soluções.</p>
+<div class="cover-extra cover-note">
+<p class="cover-note-label" id="previsto-futuro">Neste capítulo</p>
+<ul role="list" aria-labelledby="previsto-futuro">
+<li><a href="#futuro-arquitetura">Arquitetura e navegação</a></li>
+<li><a href="#futuro-orientacao">Ativação contínua</a></li>
+<li><a href="#futuro-pedidos-multi-cnpj">Operações em escala</a></li>
+<li><a href="#futuro-rotinas-rh">Rotinas do RH</a></li>
+<li><a href="#futuro-beneficios-despesas">Conexão entre soluções</a></li>
+</ul>
+</div>
+</div>
+<div class="cover-art" aria-hidden="true"><svg class="cover-icon" viewBox="0 0 24 24" focusable="false"><use href="#icon-foguete"/></svg></div>
+</section>
+<section class="slide executive executive-solution executive-reading" id="futuro-arquitetura" aria-labelledby="title-futuro-arquitetura">
+<header class="slide-header">
+<h2 id="title-futuro-arquitetura" tabindex="-1">Preparar o portal para a expansão do ecossistema</h2>
+<p class="lead">Revisar a arquitetura da informação e a navegação do Portal Ticket HR para facilitar o acesso às tarefas de benefícios e acomodar novas soluções conforme o portfólio cresça.</p>
+</header>
+
+<section class="opportunity-section" aria-labelledby="futuro-arquitetura-evidencia">
+<h3 id="futuro-arquitetura-evidencia">O que o benchmark mostrou</h3>
+<p>Entre os oito portais analisados, Ticket Edenred e Alelo concentram os acessos principais no topo, os quatro insurgentes usam a lateral e VR e Pluxee combinam os dois. Na Ticket Edenred, o menu superior oferece espaço horizontal limitado para acomodar novas rotinas e soluções.</p>
+<p><a href="#abordagens-de-design">Consultar a comparação de navegação</a></p>
+</section>
+
+<section class="opportunity-section" aria-labelledby="futuro-arquitetura-investigacao">
+<h3 id="futuro-arquitetura-investigacao">Revisar a arquitetura e a navegação</h3>
+<div class="executive-findings executive-findings-trio">
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg></div>
+<h4>Entrar pela rotina</h4>
+<p>Agrupar caminhos como gerir colaboradores, fazer pedidos e acompanhar créditos pelo trabalho que o RH precisa concluir.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg></div>
+<h4>Aprofundar por solução</h4>
+<p>Prever níveis para produtos e novas soluções. Por exemplo, uma rotina de gestão pode reunir acessos a benefícios e mobilidade sem exigir um item no topo para cada produto.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-panel"/></svg></div>
+<h4>Testar a estrutura do menu</h4>
+<p>Prototipar uma navegação que comporte mais níveis, como um menu lateral, e testar como os acessos funcionam por perfil e em telas menores.</p>
+</div>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="futuro-arquitetura-decisao">
+<span class="executive-takeaway-label">Decisão para a Ticket Edenred</span>
+<h3 id="futuro-arquitetura-decisao">Escolher uma arquitetura que comporte o crescimento</h3>
+<p>Testar com RH e Financeiro onde buscariam tarefas frequentes e novos módulos. Comparar taxa de acerto no primeiro clique e facilidade de encontrar destinos. Usar os resultados para definir os agrupamentos e a estrutura de navegação.</p>
+</section>
+</section>
+<section class="slide executive executive-solution executive-reading" id="futuro-orientacao" aria-labelledby="title-futuro-orientacao">
+<header class="slide-header">
+<h2 id="title-futuro-orientacao" tabindex="-1">Evoluir a ativação para uma experiência contínua</h2>
+<p class="lead">Levar a orientação do primeiro pedido a outros momentos da operação, como usar uma funcionalidade pela primeira vez, retomar uma tarefa ou resolver uma pendência.</p>
+</header>
+
+<section class="opportunity-section" aria-labelledby="futuro-orientacao-evidencia">
+<h3 id="futuro-orientacao-evidencia">O que o benchmark mostrou</h3>
+<p>Na análise do primeiro pedido, a Caju combina boas-vindas com avisos junto às funcionalidades. A Flash distingue etapas obrigatórias e opcionais, e o iFood Benefícios orienta a habilitação de um benefício adicional até a primeira recarga.</p>
+<p><a href="#executiva-experiencia">Consultar os achados de onboarding e ativação</a></p>
+</section>
+
+<section class="opportunity-section" aria-labelledby="futuro-orientacao-investigacao">
+<h3 id="futuro-orientacao-investigacao">Levar a orientação à tarefa</h3>
+<div class="executive-findings executive-findings-trio">
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-foguete"/></svg></div>
+<h4>Usar um recurso pela primeira vez</h4>
+<p>Ao habilitar um benefício, mostrar o que precisa estar configurado e a primeira ação que coloca o recurso em uso.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-processo"/></svg></div>
+<h4>Retomar o que já começou</h4>
+<p>Em um pedido interrompido, mostrar o que foi concluído e levar o RH de volta à próxima etapa.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-consulta"/></svg></div>
+<h4>Resolver uma pendência</h4>
+<p>Ao encontrar um bloqueio, explicar a causa e oferecer o acesso à ação que permite seguir.</p>
+</div>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="futuro-orientacao-decisao">
+<span class="executive-takeaway-label">Decisão para a Ticket Edenred</span>
+<h3 id="futuro-orientacao-decisao">Definir onde o apoio melhora a conclusão da tarefa</h3>
+<p>Testar orientação contextual em tarefas com abandono, erro ou pedidos de ajuda. Medir conclusão sem suporte e tempo de execução para quem usa o recurso pela primeira vez e para quem já conhece o caminho.</p>
+<p>No arranjo aberto, informar o RH sobre a gestão na Swap já na contratação e retomar essa informação na confirmação. Testar como o responsável recebe o acesso, identifica o próximo passo, chega ao primeiro pedido e encontra suporte em caso de pendência.</p>
+</section>
+</section>
+<section class="slide executive executive-solution executive-reading" id="futuro-pedidos-multi-cnpj" aria-labelledby="title-futuro-pedidos-multi-cnpj">
+<header class="slide-header">
+<h2 id="title-futuro-pedidos-multi-cnpj" tabindex="-1">Simplificar operações de benefícios em escala</h2>
+<p class="lead">Ampliar a gestão multiempresa no Portal Ticket HR e reduzir o retrabalho do RH e do Financeiro da preparação dos dados à conciliação.</p>
+</header>
+
+<section class="opportunity-section" aria-labelledby="futuro-pedidos-multi-cnpj-evidencia">
+<h3 id="futuro-pedidos-multi-cnpj-evidencia">O que o benchmark mostrou</h3>
+<p>O benchmark encontrou ofertas com recargas para vários CNPJs e integrações com sistemas do cliente. O Portal Ticket HR já permite fazer pedidos multi-CNPJ e oferece uma visão consolidada nos relatórios. Nas demais rotinas, a navegação e o acompanhamento da operação partem do CNPJ selecionado.</p>
+<p><a href="#comparativo-beneficios">Consultar a matriz de Gestão de benefícios</a></p>
+</section>
+
+<section class="opportunity-section" aria-labelledby="futuro-pedidos-multi-cnpj-investigacao">
+<h3 id="futuro-pedidos-multi-cnpj-investigacao">Ampliar a gestão multiempresa e as integrações</h3>
+<div class="executive-findings executive-findings-trio">
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-processo"/></svg></div>
+<h4>Operar e acompanhar vários CNPJs</h4>
+<p>Estender a visão consolidada às rotinas em que o RH e o Financeiro alternam entre empresas para acompanhar status, tratar pendências ou conferir o fechamento. Testar onde filtros e ações em lote reduzem etapas, com rastreabilidade por CNPJ.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-consulta"/></svg></div>
+<h4>Priorizar APIs e integrações</h4>
+<p>Conectar as etapas com mais troca manual de dados entre portal, folha e ERP. Priorizar o envio de dados, o retorno das validações e dos status e a disponibilidade dos dados de cobrança e pagamento para o fechamento.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-despesas"/></svg></div>
+<h4>Facilitar a correção e a conciliação</h4>
+<p>Permitir que o RH corrija e reenvie só os registros afetados. Testar IA para agrupar erros, sugerir correções e sinalizar divergências entre pedidos, créditos, pagamentos e documentos para revisão do Financeiro.</p>
+</div>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="futuro-pedidos-multi-cnpj-decisao">
+<span class="executive-takeaway-label">Decisão para a Ticket Edenred</span>
+<h3 id="futuro-pedidos-multi-cnpj-decisao">Escolher quais operações consolidar e integrar primeiro</h3>
+<p>Acompanhar fechamentos com RH e Financeiro em clientes com volumes e sistemas diferentes. Usar o tempo gasto, a frequência dos erros e o impacto das divergências para priorizar ações no portal, integrações e casos em que a IA possa reduzir o esforço de revisão.</p>
+</section>
+</section>
+<section class="slide executive executive-solution executive-reading" id="futuro-rotinas-rh" aria-labelledby="title-futuro-rotinas-rh">
+<header class="slide-header">
+<h2 id="title-futuro-rotinas-rh" tabindex="-1">Organizar a experiência em torno das rotinas do RH</h2>
+<p class="lead">Conectar a gestão de benefícios às rotinas de admissão, mudança cadastral e desligamento, reaproveitando dados dos sistemas que o RH já utiliza.</p>
+</header>
+
+<section class="opportunity-section" aria-labelledby="futuro-rotinas-rh-evidencia">
+<h3 id="futuro-rotinas-rh-evidencia">O que o benchmark mostrou</h3>
+<p>As ofertas analisadas vão do reaproveitamento de cadastros a plataformas com várias rotinas de RH. A VR leva o cadastro da admissão ao pedido de alimentação, enquanto a Swile documenta pedidos pelo TOTVS RM com devolução de status.</p>
+<p><a href="#executiva-rh">Consultar a análise de Sistemas de RH</a></p>
+</section>
+
+<section class="opportunity-section" aria-labelledby="futuro-rotinas-rh-investigacao">
+<h3 id="futuro-rotinas-rh-investigacao">Conectar benefícios aos eventos do RH</h3>
+<div class="executive-findings executive-findings-trio">
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg></div>
+<h4>Admissão</h4>
+<p>Reaproveitar dados já validados para cadastrar a pessoa e preparar a inclusão nos benefícios elegíveis.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-metodo"/></svg></div>
+<h4>Mudança cadastral</h4>
+<p>Identificar quando mudanças de filial, centro de custo ou vínculo afetam a elegibilidade e quem precisa confirmá-las.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-beneficios"/></svg></div>
+<h4>Desligamento</h4>
+<p>Usar a data do desligamento para sinalizar ajustes antes da próxima recarga, conforme as regras de cada produto.</p>
+</div>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="futuro-rotinas-rh-decisao">
+<span class="executive-takeaway-label">Decisão para a Ticket Edenred</span>
+<h3 id="futuro-rotinas-rh-decisao">Escolher quais eventos conectar primeiro</h3>
+<p>Mapear por perfil de cliente onde nasce cada dado, quem o atualiza e quanto trabalho se repete. A partir disso, avaliar se cada rotina pede integração com o sistema existente, uma ação em lote ou apoio dentro do portal.</p>
+</section>
+</section>
+<section class="slide executive executive-solution executive-reading" id="futuro-beneficios-despesas" aria-labelledby="title-futuro-beneficios-despesas">
+<header class="slide-header">
+<h2 id="title-futuro-beneficios-despesas" tabindex="-1">Conectar soluções a partir das necessidades do cliente</h2>
+<p class="lead">Usar a rotina do cliente para decidir onde integrar ferramentas existentes, facilitar o acesso a soluções do ecossistema ou incorporar novas capacidades ao portal. Benefícios e despesas oferecem um primeiro recorte para avaliar essas opções.</p>
+</header>
+
+<section class="opportunity-section" aria-labelledby="futuro-beneficios-despesas-evidencia">
+<h3 id="futuro-beneficios-despesas-evidencia">O que o benchmark mostrou</h3>
+<p>O recorte de oito marcas identificou ofertas que conectam comprovantes e aprovação e outras que chegam ao pagamento em lote ou ao envio de despesas aprovadas ao ERP. O Empresarial Edenred já documenta limites, comprovantes e aprovação. Vale confirmar a cobertura atual nas etapas seguintes.</p>
+<p><a href="#executiva-despesas">Consultar a análise de Gestão de despesas</a></p>
+</section>
+
+<section class="opportunity-section" aria-labelledby="futuro-beneficios-despesas-investigacao">
+<h3 id="futuro-beneficios-despesas-investigacao">Conectar soluções onde há trabalho em comum</h3>
+<div class="executive-findings executive-findings-trio">
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-rh"/></svg></div>
+<h4>Reaproveitar cadastros</h4>
+<p>Mapear se pessoas, filiais e centros de custo são mantidos em mais de um sistema e qual é a origem de cada dado.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-escopo-despesas"/></svg></div>
+<h4>Aprovar e reembolsar</h4>
+<p>Acompanhar o que o Financeiro precisa conferir, aprovar e lançar para pagar uma despesa, considerando suas regras e alçadas.</p>
+</div>
+<div class="executive-finding">
+<div class="executive-finding-icon"><svg class="nav-icon" aria-hidden="true" focusable="false"><use href="#icon-processo"/></svg></div>
+<h4>Fechar e conciliar</h4>
+<p>Identificar quais dados de despesas aprovadas precisam chegar ao ERP e como a confirmação de pagamento retorna para a conciliação.</p>
+</div>
+</div>
+</section>
+
+<section class="executive-takeaway" aria-labelledby="futuro-beneficios-despesas-decisao">
+<span class="executive-takeaway-label">Decisão para a Ticket Edenred</span>
+<h3 id="futuro-beneficios-despesas-decisao">Definir como conectar cada solução à operação do cliente</h3>
+<p>Comparar rotinas por volume de operação e pelos sistemas que o cliente já utiliza. Identificar onde o maior ganho para RH e Financeiro está em integrar o ERP ou a ferramenta de despesas, facilitar o acesso a uma solução complementar ou incorporar uma etapa ao portal.</p>
+<p>Para clientes que possam operar os dois arranjos, verificar se RH e Financeiro repetem cadastros ou precisam reunir pedidos e relatórios do Portal Ticket e da Swap. Usar essa evidência para decidir se basta facilitar o acesso à plataforma certa ou se vale integrar dados e rotinas.</p>
+<p>Em quais rotinas faz sentido oferecer o controle de abastecimento dentro da gestão de despesas? Em quais é mais útil conectar a solução de frotas à plataforma para que o Financeiro acompanhe esses gastos no mesmo lugar?</p>
+<p>Em mobilidade, vale confirmar se o colaborador consegue usar o Saldo Mobilidade para pagar pedágio e estacionamento. A partir daí, investigar se basta facilitar o acesso à solução existente, se o RH precisa configurar regras de uso no Portal Ticket ou se o Financeiro precisa receber dados de gastos para conciliação. <a href="#executiva-mobilidade">Consultar a análise de Mobilidade</a>.</p>
+</section>
+</section>
+<section class="slide cover chapter-cover" id="mercado" aria-labelledby="title-mercado">
+<div class="cover-content">
+<h2 id="title-mercado" tabindex="-1">Consulta ao <span>benchmark</span></h2>
+<p class="lead">Volte a esta área sempre que precisar comparar o que as oito empresas oferecem, buscar referências para uma pesquisa ou revisar um fluxo. Consulte as matrizes de funcionalidades e veja como os portais orientam o RH da contratação à operação de benefícios.</p>
+<div class="cover-extra cover-note">
+<p class="cover-note-label" id="previsto-mercado">Neste capítulo</p>
+<ul role="list" aria-labelledby="previsto-mercado">
+<li><a href="#comparativo-beneficios">Comparativo de funcionalidades</a></li>
+<li><a href="#jornada-de-pedido">Jornada de pedido</a></li>
+<li><a href="#experiencia-nao-logada">Design da experiência</a></li>
+</ul>
+</div>
+</div>
+<div class="cover-art" aria-hidden="true"><svg class="cover-icon" viewBox="0 0 24 24" focusable="false"><use href="#icon-consulta"/></svg></div>
+</section>
+<template id="functional-map-template">
+<section class="slide functional-map-slide" id="comparativo-FRONT" aria-labelledby="title-comparativo-FRONT" hidden>
+<header class="slide-header">
+<h2 id="title-comparativo-FRONT" tabindex="-1"></h2>
+</header>
+<div class="functional-map">
+<div class="functional-map-panel">
+<p class="note" id="FRONT-functional-map-scope" hidden></p>
+<div class="functional-map-toolbar">
+<div class="functional-map-theme">
+<select aria-label="Grupo de funcionalidades" id="FRONT-functional-map-theme" aria-controls="FRONT-functional-map-table"></select>
+</div>
+</div>
+<p class="visually-hidden" id="FRONT-functional-map-keyboard">Use as setas para navegar pelos símbolos da tabela. Pressione Escape para fechar a explicação.</p>
+<p class="visually-hidden" id="FRONT-functional-map-announcement" aria-live="polite"></p>
+<div class="table-wrap functional-map-wrap" tabindex="0" role="region" aria-label="Matriz de funcionalidades">
+<table id="FRONT-functional-map-table" class="functional-map-table" aria-describedby="FRONT-functional-map-keyboard">
+<caption class="visually-hidden">Comparação entre empresas por funcionalidade</caption>
+<colgroup><col class="functional-map-label-column"></colgroup>
+<colgroup span="4"></colgroup>
+<colgroup span="4"></colgroup>
+<thead>
+<tr><td></td><th scope="colgroup" colspan="4" class="functional-map-incumbents">Incumbentes</th><th scope="colgroup" colspan="4" class="functional-map-insurgents">Insurgentes</th></tr>
+<tr><th scope="col">Funcionalidade</th><th scope="col" data-company-heading="Ticket Edenred">Ticket Edenred</th><th scope="col" data-company-heading="VR">VR</th><th scope="col">Alelo</th><th scope="col">Pluxee</th><th scope="col" aria-label="iFood Benefícios">iFood<br>Benefícios</th><th scope="col">Caju</th><th scope="col">Flash</th><th scope="col">Swile</th></tr>
+</thead>
+<tbody id="FRONT-functional-map-rows"></tbody>
+</table>
+</div>
+<p class="functional-map-empty" id="FRONT-functional-map-empty" hidden>Nenhuma funcionalidade neste grupo.</p>
+<p class="sources functional-map-sources"><span id="FRONT-functional-map-source">Matriz funcional revisada</span></p>
+</div>
+</div>
+<div class="functional-map-tooltip" id="FRONT-functional-map-tooltip" role="tooltip" hidden></div>
+</section>
+</template>
+<section class="slide experience-matrix-slide order-journey-slide" id="jornada-de-pedido" aria-labelledby="title-jornada-de-pedido">
+<header class="slide-header">
+<h2 id="title-jornada-de-pedido" tabindex="-1">Jornada de pedido</h2>
+</header>
+<div class="order-journey-toolbar">
+<div class="benchmark-tabs" role="tablist" aria-label="Formato do pedido">
+<button type="button" id="journey-tab-digitado" role="tab" data-mode="digitado" aria-controls="journey-format-panel" aria-selected="true" tabindex="0">Digitado</button>
+<button type="button" id="journey-tab-planilha" role="tab" data-mode="planilha" aria-controls="journey-format-panel" aria-selected="false" tabindex="-1">Por planilha</button>
+</div>
+<button type="button" class="experience-company-trigger" popovertarget="journey-company-menu">
+<span>Selecionar empresas</span>
+</button>
+</div>
+<div class="experience-company-menu" id="journey-company-menu" popover>
+<fieldset class="experience-company-options">
+<legend>Empresas para comparar</legend>
+<label class="experience-company-all"><input type="checkbox"> Todas as empresas</label>
+</fieldset>
+</div>
+<div id="journey-format-panel" role="tabpanel" aria-labelledby="journey-tab-digitado">
+<p class="order-journey-scroll-hint" hidden>Role na horizontal para ver todas as etapas.</p>
+<div class="order-journey-canvas" role="region" aria-label="Sequência de etapas por empresa" tabindex="0">
+<ul class="order-journey-rows" aria-label="Empresas e jornadas"></ul>
+<p class="order-journey-empty" hidden>Selecione pelo menos uma empresa para comparar.</p>
+</div>
+<p class="order-journey-key"><span class="order-journey-tag" data-step="pendente">A confirmar</span> Tela, etapa ou continuidade em aberto.</p>
+<p class="visually-hidden order-journey-status" aria-live="polite"></p>
+</div>
+<div class="order-journey-tooltip" role="tooltip" popover="manual">
+<strong></strong>
+<p></p>
+</div>
+</section>
+<section class="slide experience-matrix-slide" id="experiencia-nao-logada" aria-labelledby="title-experiencia-nao-logada">
+<header class="slide-header">
+<h2 id="title-experiencia-nao-logada" tabindex="-1">Experiência não logada</h2>
+</header>
+<p class="visually-hidden experience-company-announcement" aria-live="polite"></p>
+<div class="experience-company-toolbar">
+<button type="button" class="experience-company-trigger" popovertarget="experience-company-menu">
+<span>Selecionar empresas</span>
+</button>
+</div>
+<div class="table-wrap functional-map-wrap public-experience-wrap" tabindex="0" role="region" aria-label="Matriz da experiência não logada">
+<table id="public-experience-table" class="functional-map-table public-experience-table">
+<caption class="visually-hidden">Contratação de benefícios por empresa e critério. Sites públicos consultados em desktop em 3 de dezembro de 2026.</caption>
+<thead>
+<tr>
+<th scope="col">Critério</th>
+</tr>
+</thead>
+</table>
+</div>
+<div class="experience-company-menu" id="experience-company-menu" popover>
+<fieldset class="experience-company-options">
+<legend>Empresas para comparar</legend>
+<label class="experience-company-all"><input type="checkbox"> Todas as empresas</label>
+</fieldset>
+</div>
+</section>
+<section class="slide experience-matrix-slide" id="login-mfa-suporte" aria-labelledby="title-login-mfa-suporte">
+<header class="slide-header">
+<h2 id="title-login-mfa-suporte" tabindex="-1">Login, MFA e suporte</h2>
+</header>
+<p class="visually-hidden experience-company-announcement" aria-live="polite"></p>
+<div class="experience-company-toolbar">
+<button type="button" class="experience-company-trigger" popovertarget="access-company-menu">
+<span>Selecionar empresas</span>
+</button>
+</div>
+<div class="table-wrap functional-map-wrap public-experience-wrap" tabindex="0" role="region" aria-label="Matriz de login, MFA e suporte">
+<table id="access-experience-table" class="functional-map-table public-experience-table">
+<caption class="visually-hidden">Telas públicas consultadas em desktop em 3 de dezembro de 2026. Primeiro acesso e suporte no portal têm cobertura documental parcial.</caption>
+<thead>
+<tr>
+<th scope="col">Critério</th>
+</tr>
+</thead>
+</table>
+</div>
+<div class="experience-company-menu" id="access-company-menu" popover>
+<fieldset class="experience-company-options">
+<legend>Empresas para comparar</legend>
+<label class="experience-company-all"><input type="checkbox"> Todas as empresas</label>
+</fieldset>
+</div>
+</section>
+<section class="slide experience-matrix-slide" id="pedidos-beneficios" aria-labelledby="title-pedidos-beneficios">
+<header class="slide-header">
+<h2 id="title-pedidos-beneficios" tabindex="-1">Pedidos</h2>
+</header>
+<p class="visually-hidden experience-company-announcement" aria-live="polite"></p>
+<div class="experience-company-toolbar">
+<button type="button" class="experience-company-trigger" popovertarget="orders-company-menu">
+<span>Selecionar empresas</span>
+</button>
+</div>
+<div class="table-wrap functional-map-wrap public-experience-wrap" tabindex="0" role="region" aria-label="Matriz de pedidos de benefícios">
+<table id="orders-experience-table" class="functional-map-table public-experience-table">
+<caption class="visually-hidden">Comparação das etapas dos pedidos de benefícios. A sequência e a cobertura variam por empresa, modalidade e produto.</caption>
+<thead>
+<tr>
+<th scope="col">Critério</th>
+</tr>
+</thead>
+</table>
+</div>
+<div class="experience-company-menu" id="orders-company-menu" popover>
+<fieldset class="experience-company-options">
+<legend>Empresas para comparar</legend>
+<label class="experience-company-all"><input type="checkbox"> Todas as empresas</label>
+</fieldset>
+</div>
+</section>
+<section class="slide experience-matrix-slide" id="relatorios-beneficios" aria-labelledby="title-relatorios-beneficios">
+<header class="slide-header">
+<h2 id="title-relatorios-beneficios" tabindex="-1">Relatórios</h2>
+</header>
+<p class="visually-hidden experience-company-announcement" aria-live="polite"></p>
+<div class="experience-company-toolbar">
+<p class="reports-reading-hint">Selecione menos empresas para ganhar espaço. Textos sublinhados abrem o detalhe.</p>
+<button type="button" class="experience-company-trigger" popovertarget="reports-company-menu">
+<span>Selecionar empresas</span>
+</button>
+</div>
+<div class="table-wrap functional-map-wrap public-experience-wrap" tabindex="0" role="region" aria-label="Comparação de relatórios de benefícios">
+<table id="reports-experience-table" class="functional-map-table public-experience-table">
+<caption class="visually-hidden">Comparação documental dos relatórios de benefícios. A validar indica evidência insuficiente no produto comparado.</caption>
+<thead>
+<tr>
+<th scope="col">Critério</th>
+</tr>
+</thead>
+</table>
+</div>
+<div class="experience-company-menu" id="reports-company-menu" popover>
+<fieldset class="experience-company-options">
+<legend>Empresas para comparar</legend>
+<label class="experience-company-all"><input type="checkbox"> Todas as empresas</label>
+</fieldset>
+</div>
+</section>
+<section class="slide experience-matrix-slide design-pattern-slide executive-reading" id="abordagens-de-design" aria-labelledby="title-abordagens-de-design">
+<header class="slide-header">
+<h2 id="title-abordagens-de-design" tabindex="-1">Abordagens de design</h2>
+</header>
+<p class="design-pattern-intro">Como os portais de benefícios usam cor, hierarquia, linguagem, arquitetura e navegação para orientar o RH?</p>
+<div class="benchmark-tabs design-pattern-tabs" role="tablist" aria-label="Abordagens de design">
+<button type="button" role="tab" id="design-tab-cor" aria-controls="design-panel-cor" aria-selected="true" tabindex="0">Cor e marca</button>
+<button type="button" role="tab" id="design-tab-tipo" aria-controls="design-panel-tipo" aria-selected="false" tabindex="-1">Tipografia e hierarquia</button>
+<button type="button" role="tab" id="design-tab-voz" aria-controls="design-panel-voz" aria-selected="false" tabindex="-1">Tom de voz</button>
+<button type="button" role="tab" id="design-tab-arquitetura" aria-controls="design-panel-arquitetura" aria-selected="false" tabindex="-1">Arquitetura</button>
+<button type="button" role="tab" id="design-tab-navegacao" aria-controls="design-panel-navegacao" aria-selected="false" tabindex="-1">Navegação</button>
+</div>
+<div class="design-pattern-panel" role="tabpanel" id="design-panel-cor" aria-labelledby="design-tab-cor">
+<div class="design-pattern-context"><h3>Que função a cor desempenha no portal?</h3><p>Observamos como a cor identifica a marca, orienta ações e distingue seleções, avisos e estados. Os grupos descrevem o uso que mais se destacou nos elementos observados. Uma mesma cor pode cumprir mais de uma função.</p></div>
+<div class="design-pattern-grid executive-findings executive-findings-trio"><section class="executive-finding" aria-labelledby="design-cor-0"><h3 id="design-cor-0">Cor de marca nas ações principais</h3><p>A cor identifica a marca e, nos controles observados, dá ênfase principalmente a botões de ação, como enviar um pedido ou solicitar um relatório.</p><ul class="design-companies" role="list"><li><button class="design-company is-ticket is-incumbent" aria-label="Ticket Edenred, incumbente" type="button" aria-haspopup="dialog" data-design-note="O vermelho identifica a Ticket Edenred e, nos recortes de pedidos e relatórios, destaca as ações principais sobre superfícies claras. A classificação descreve seu papel nos controles dessas telas." data-design-company="Ticket Edenred" data-design-source="Tutorial do Portal Ticket, pp. 6–8, 30–38 e 69–72" data-design-url=""><strong>Ticket Edenred</strong></button></li><li><button class="design-company is-incumbent" aria-label="VR, incumbente" type="button" aria-haspopup="dialog" data-design-note="O verde vivo destaca a confirmação do envio. Outras ações usam botões e menus escuros." data-design-company="VR" data-design-source="Análise UX do SuperPortal VR e Central de Ajuda VR" data-design-url=""><strong>VR</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-cor-1"><h3 id="design-cor-1">Cor de marca na navegação e nas ações</h3><p>A cor de marca também ajuda a mostrar onde o RH está ou o que selecionou, aparecendo no menu ativo, nas seleções e nos botões.</p><ul class="design-companies" role="list"><li><button class="design-company is-insurgent" aria-label="Caju, insurgente" type="button" aria-haspopup="dialog" data-design-note="Nos recortes do redesign de 2025, o vermelho e o rosa aparecem em seleções de navegação e ações." data-design-company="Caju" data-design-source="Redesign do portal para RH e ajuda oficial da Caju" data-design-url="https://ifdesign.com/en/winner-ranking/project/caju-redesign-seamless-experience-all-in-one/763909"><strong>Caju</strong></button></li><li><button class="design-company is-insurgent" aria-label="Flash, insurgente" type="button" aria-haspopup="dialog" data-design-note="O rosa aparece no item ativo do menu e nos atalhos da demonstração do portal." data-design-company="Flash" data-design-source="Demonstração e ajuda oficial da Plataforma Flash" data-design-url="https://flashapp.com.br/plataforma"><strong>Flash</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-cor-2"><h3 id="design-cor-2">Cores próprias para funções e estados</h3><p>Além das cores que identificam a marca, a interface usa outras cores para distinguir ações, filtros ativos, avisos ou estados.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="Alelo, incumbente" type="button" aria-haspopup="dialog" data-design-note="Verde em títulos e contornos. Azul e amarelo separam tipos de aviso." data-design-company="Alelo" data-design-source="Análise UX da Alelo e manual do Sistema de Pedidos PME" data-design-url=""><strong>Alelo</strong></button></li><li><button class="design-company is-incumbent" aria-label="Pluxee, incumbente" type="button" aria-haspopup="dialog" data-design-note="Verde na ilustração de montagem do pedido. Azul nos botões das opções." data-design-company="Pluxee" data-design-source="Manual Pluxee Brasil para Clientes" data-design-url="https://www.pluxee.com.br/sites/g/files/jclxxe291/files/2024-10/MANUAL%20PLUXEE%20PARA%20CLIENTES.pdf"><strong>Pluxee</strong></button></li><li><button class="design-company is-insurgent" aria-label="iFood Benefícios, insurgente" type="button" aria-haspopup="dialog" data-design-note="Identificação em vermelho. Botões em tons neutros nas telas de recarga revisadas." data-design-company="iFood Benefícios" data-design-source="Manual do Gestor do iFood Benefícios" data-design-url="https://marketing-assets-benefits.ifood.com.br/assets/referral-channel/manual_gestor.pdf"><strong>iFood Benefícios</strong></button></li><li><button class="design-company is-insurgent" aria-label="Swile, insurgente" type="button" aria-haspopup="dialog" data-design-note="Na lista de colaboradores, azul indica o filtro ativo. No histórico de pedidos, azul e vermelho diferenciam estados. O agrupamento descreve essas telas operacionais." data-design-company="Swile" data-design-source="Central de Ajuda da Dash RH" data-design-url="https://ajuda.swile.com.br/hc/pt-br/articles/5704027959063-Como-gerar-exportar-um-relat%C3%B3rio-de-colaboradores"><strong>Swile</strong></button></li></ul></section></div></div>
+<div class="design-pattern-panel" role="tabpanel" id="design-panel-tipo" aria-labelledby="design-tab-tipo" hidden>
+<div class="design-pattern-context"><h3>O que a hierarquia visual faz o RH ler primeiro?</h3><p>Comparamos tamanho, peso e posição do texto para entender o que a tela prioriza em cada tarefa: situar o RH, explicar uma regra ou facilitar a consulta de dados.</p></div>
+<div class="design-pattern-grid executive-findings executive-findings-trio"><section class="executive-finding" aria-labelledby="design-tipo-0"><h3 id="design-tipo-0">Título em primeiro plano</h3><p>O título é o elemento mais destacado e ajuda o RH a reconhecer a tarefa antes de ler instruções ou escolher uma opção.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="VR, incumbente" type="button" aria-haspopup="dialog" data-design-note="Nos modais revistos, o título domina o bloco. Os botões ficam numa faixa separada." data-design-company="VR" data-design-source="Análise UX do SuperPortal VR e Central de Ajuda VR" data-design-url=""><strong>VR</strong></button></li><li><button class="design-company is-ticket is-incumbent" aria-label="Ticket Edenred, incumbente" type="button" aria-haspopup="dialog" data-design-note="Títulos escuros e em negrito diferenciam a tarefa dos textos de apoio em pedidos e consultas." data-design-company="Ticket Edenred" data-design-source="Tutorial do Portal Ticket, pp. 6–8, 30–38 e 69–72" data-design-url=""><strong>Ticket Edenred</strong></button></li><li><button class="design-company is-incumbent" aria-label="Pluxee, incumbente" type="button" aria-haspopup="dialog" data-design-note="Na tela de montagem, o título e a pergunta dão a referência de leitura antes dos cards de modalidade. A classificação se aplica a esse recorte." data-design-company="Pluxee" data-design-source="Manual Pluxee Brasil para Clientes" data-design-url="https://www.pluxee.com.br/sites/g/files/jclxxe291/files/2024-10/MANUAL%20PLUXEE%20PARA%20CLIENTES.pdf#page=20"><strong>Pluxee</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-tipo-1"><h3 id="design-tipo-1">Orientação em primeiro plano</h3><p>Instruções e regras recebem mais destaque quando é importante entender uma condição ou uma consequência antes de agir.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="Alelo, incumbente" type="button" aria-haspopup="dialog" data-design-note="O negrito diferencia o título e destaca trechos que explicam regras ou consequências." data-design-company="Alelo" data-design-source="Análise UX da Alelo e manual do Sistema de Pedidos PME" data-design-url=""><strong>Alelo</strong></button></li><li><button class="design-company is-insurgent" aria-label="Flash, insurgente" type="button" aria-haspopup="dialog" data-design-note="Na confirmação de estorno publicada pela Flash, um bloco explica a regra antes do comando final. A classificação se aplica a essa tela de risco." data-design-company="Flash" data-design-source="Demonstração e ajuda oficial da Plataforma Flash" data-design-url="https://flashapp.com.br/novidades-de-produto/estorno-na-plataforma"><strong>Flash</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-tipo-2"><h3 id="design-tipo-2">Dados e controles em primeiro plano</h3><p>Valores, filtros, rótulos e tabelas ganham destaque para facilitar localizar informações e interagir com elas.</p><ul class="design-companies" role="list"><li><button class="design-company is-insurgent" aria-label="iFood Benefícios, insurgente" type="button" aria-haspopup="dialog" data-design-note="Nas telas de recarga, o título em forma de pergunta se distingue dos rótulos menores da tabela e dos campos." data-design-company="iFood Benefícios" data-design-source="Manual do Gestor do iFood Benefícios" data-design-url="https://marketing-assets-benefits.ifood.com.br/assets/referral-channel/manual_gestor.pdf"><strong>iFood Benefícios</strong></button></li><li><button class="design-company is-insurgent" aria-label="Swile, insurgente" type="button" aria-haspopup="dialog" data-design-note="Na lista de colaboradores, título, faixa de filtros e cabeçalho da tabela criam níveis com pouca variação de escala." data-design-company="Swile" data-design-source="Central de Ajuda da Dash RH" data-design-url="https://ajuda.swile.com.br/hc/pt-br/articles/5704027959063-Como-gerar-exportar-um-relat%C3%B3rio-de-colaboradores"><strong>Swile</strong></button></li><li><button class="design-company is-insurgent" aria-label="Caju, insurgente" type="button" aria-haspopup="dialog" data-design-note="No painel de Créditos Caju do redesign, o valor de cada carteira ganha destaque nos cards, seguido dos dados da tabela." data-design-company="Caju" data-design-source="Redesign do portal para RH e ajuda oficial da Caju" data-design-url="https://ifdesign.com/en/winner-ranking/project/caju-redesign-seamless-experience-all-in-one/763909"><strong>Caju</strong></button></li></ul></section></div></div>
+<div class="design-pattern-panel" role="tabpanel" id="design-panel-voz" aria-labelledby="design-tab-voz" hidden>
+<div class="design-pattern-context"><h3>Como o texto orienta a próxima ação?</h3><p>Observamos a linguagem em entradas, escolhas e tarefas para entender como o portal ajuda o RH a começar, tomar uma decisão ou executar uma ação.</p></div>
+<div class="design-pattern-grid executive-findings executive-findings-trio"><section class="executive-finding" aria-labelledby="design-voz-0"><h3 id="design-voz-0">Convida a começar</h3><p>Saudações e convites apresentam o primeiro passo, como preparar a conta ou convidar a equipe.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="Alelo, incumbente" type="button" aria-haspopup="dialog" data-design-note="“Que legal!” e “Oba!” aparecem na Loja. No portal, surgem termos mais técnicos." data-design-company="Alelo" data-design-source="Análise UX da Alelo e manual do Sistema de Pedidos PME" data-design-url=""><strong>Alelo</strong></button></li><li><button class="design-company is-insurgent" aria-label="Caju, insurgente" type="button" aria-haspopup="dialog" data-design-note="“Comece por aqui” convida o RH a iniciar a preparação da conta." data-design-company="Caju" data-design-source="Redesign do portal para RH e ajuda oficial da Caju" data-design-url=""><strong>Caju</strong></button></li><li><button class="design-company is-insurgent" aria-label="Flash, insurgente" type="button" aria-haspopup="dialog" data-design-note="“Convide a sua equipe” contrasta com instruções formais nos recortes de estorno." data-design-company="Flash" data-design-source="Demonstração e ajuda oficial da Plataforma Flash" data-design-url="https://flashapp.com.br/novidades-de-produto/estorno-na-plataforma"><strong>Flash</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-voz-1"><h3 id="design-voz-1">Orienta com perguntas</h3><p>A pergunta explicita o que o RH precisa decidir e prepara a leitura das opções ou da confirmação.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="VR, incumbente" type="button" aria-haspopup="dialog" data-design-note="“Confirma o envio de pedidos de benefícios por arquivo?” abre o modal de confirmação." data-design-company="VR" data-design-source="Análise UX do SuperPortal VR e Central de Ajuda VR" data-design-url=""><strong>VR</strong></button></li><li><button class="design-company is-incumbent" aria-label="Pluxee, incumbente" type="button" aria-haspopup="dialog" data-design-note="“Como você quer montar seu pedido?” apresenta as opções de montagem." data-design-company="Pluxee" data-design-source="Manual Pluxee Brasil para Clientes" data-design-url="https://www.pluxee.com.br/sites/g/files/jclxxe291/files/2024-10/MANUAL%20PLUXEE%20PARA%20CLIENTES.pdf"><strong>Pluxee</strong></button></li><li><button class="design-company is-insurgent" aria-label="iFood Benefícios, insurgente" type="button" aria-haspopup="dialog" data-design-note="“Quem você quer incluir na recarga?” apresenta a seleção de participantes." data-design-company="iFood Benefícios" data-design-source="Manual do Gestor do iFood Benefícios" data-design-url="https://marketing-assets-benefits.ifood.com.br/assets/referral-channel/manual_gestor.pdf"><strong>iFood Benefícios</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-voz-2"><h3 id="design-voz-2">Diz diretamente o que fazer</h3><p>O texto nomeia a ação com um verbo ou um rótulo direto, como gerenciar usuários ou solicitar um relatório.</p><ul class="design-companies" role="list"><li><button class="design-company is-ticket is-incumbent" aria-label="Ticket Edenred, incumbente" type="button" aria-haspopup="dialog" data-design-note="“Gerenciar usuários” e “Solicitar relatório” nomeiam a tarefa nos recortes operacionais." data-design-company="Ticket Edenred" data-design-source="Tutorial do Portal Ticket, pp. 6–8, 30–38 e 69–72" data-design-url=""><strong>Ticket Edenred</strong></button></li><li><button class="design-company is-insurgent" aria-label="Swile, insurgente" type="button" aria-haspopup="dialog" data-design-note="“Novo pedido” e “Concluir” aparecem nos registros da Dash RH." data-design-company="Swile" data-design-source="Central de Ajuda da Dash RH" data-design-url="https://ajuda.swile.com.br/hc/pt-br/articles/4409270322455-Como-lan%C3%A7ar-um-pedido-de-benef%C3%ADcio-na-Dash-RH-avulso-por-grupo-ou-por-planilha"><strong>Swile</strong></button></li></ul></section></div></div>
+<div class="design-pattern-panel" role="tabpanel" id="design-panel-arquitetura" aria-labelledby="design-tab-arquitetura" hidden>
+<div class="design-pattern-context"><h3>Como o portal agrupa as tarefas do RH?</h3><p>Observamos como os destinos são agrupados para entender se o RH encontra uma tarefa pelo que precisa fazer, pela solução contratada ou por uma combinação das duas.</p></div>
+<div class="design-pattern-grid executive-findings executive-findings-trio"><section class="executive-finding" aria-labelledby="design-arquitetura-0"><h3 id="design-arquitetura-0">Por tarefa</h3><p>O RH encontra atividades como pedidos, cadastro e relatórios em entradas próprias ou em grupos organizados pelo tipo de trabalho.</p><ul class="design-companies" role="list"><li><button class="design-company is-ticket is-incumbent" aria-label="Ticket Edenred, incumbente" type="button" aria-haspopup="dialog" data-design-note="Meus Pedidos, Colaboradores e Relatórios têm entradas próprias no Portal RH." data-design-company="Ticket Edenred" data-design-source="Tutorial do Portal Ticket, pp. 6–8, 30–38 e 69–72" data-design-url=""><strong>Ticket Edenred</strong></button></li><li><button class="design-company is-incumbent" aria-label="Alelo, incumbente" type="button" aria-haspopup="dialog" data-design-note="Pedidos, Cartões, Cadastro e Relatórios têm entradas próprias no Sistema de Pedidos PME." data-design-company="Alelo" data-design-source="Sistema de Pedidos PME e Manual Pré-Pagos, pp. 76 e 91" data-design-url="https://www.alelo.com.br/content/dam/pre_pagos20/documentos/Manual_Portal_Pre-Pagos_2024.pdf#page=91"><strong>Alelo</strong></button></li><li><button class="design-company is-incumbent" aria-label="Pluxee, incumbente" type="button" aria-haspopup="dialog" data-design-note="Pedidos, Cartões e Relatórios ficam em categorias próprias no menu retrátil." data-design-company="Pluxee" data-design-source="Manual Pluxee Brasil para Clientes" data-design-url="https://www.pluxee.com.br/sites/g/files/jclxxe291/files/2024-10/MANUAL%20PLUXEE%20PARA%20CLIENTES.pdf"><strong>Pluxee</strong></button></li><li><button class="design-company is-insurgent" aria-label="iFood Benefícios, insurgente" type="button" aria-haspopup="dialog" data-design-note="Depois da seleção do CNPJ, Recargas e Relatórios têm entradas próprias no portal." data-design-company="iFood Benefícios" data-design-source="Manual do Gestor do iFood Benefícios" data-design-url="https://marketing-assets-benefits.ifood.com.br/assets/referral-channel/manual_gestor.pdf"><strong>iFood Benefícios</strong></button></li><li><button class="design-company is-insurgent" aria-label="Swile, insurgente" type="button" aria-haspopup="dialog" data-design-note="Financeiro reúne Pedidos. O relatório sai da própria lista de pedidos." data-design-company="Swile" data-design-source="Central de Ajuda da Dash RH" data-design-url="https://ajuda.swile.com.br/hc/pt-br/articles/23691106680983-Como-exportar-o-relat%C3%B3rio-dos-meus-pedidos-na-Dash-RH"><strong>Swile</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-arquitetura-1"><h3 id="design-arquitetura-1">Por solução</h3><p>O RH entra em um módulo, como Benefícios ou Mobilidade, e encontra nele as tarefas relacionadas àquele produto.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="VR, incumbente" type="button" aria-haspopup="dialog" data-design-note="Benefícios e Mobilidade são contextos distintos. Dentro de Benefícios, o menu agrupa as tarefas desse módulo." data-design-company="VR" data-design-source="Análise UX do SuperPortal VR e Central de Ajuda VR" data-design-url="https://materiais.vr.com.br/central-de-ajuda/beneficios-meus-pedidos-como-acompanhar-o-status-gerar-relatorios-e-gerenciar-seus-pedidos/"><strong>VR</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-arquitetura-2"><h3 id="design-arquitetura-2">Por solução com tarefas em comum</h3><p>Os módulos reúnem as tarefas de cada produto e convivem com áreas compartilhadas, como uma central de relatórios.</p><ul class="design-companies" role="list"><li><button class="design-company is-insurgent" aria-label="Flash, insurgente" type="button" aria-haspopup="dialog" data-design-note="Áreas por produto coexistem com uma Central de Relatórios compartilhada." data-design-company="Flash" data-design-source="Demonstração e ajuda oficial da Plataforma Flash" data-design-url="https://faq.flashapp.com.br/kb/guide/pt-BR/como-acessar-a-central-de-relatorios-a3AMUUapf7/Steps/5130836"><strong>Flash</strong></button></li><li><button class="design-company is-insurgent" aria-label="Caju, insurgente" type="button" aria-haspopup="dialog" data-design-note="Pedidos fica dentro de Benefícios e Premiações. Gestão de Pessoas e Financeiro aparecem como entradas transversais no menu do recorte documentado." data-design-company="Caju" data-design-source="Redesign do portal para RH e ajuda oficial da Caju" data-design-url="https://ajuda.caju.com.br/s/toparticles/article/Como-permitir-que-colaboradores-transferiram-saldo-entre-categorias"><strong>Caju</strong></button></li></ul></section></div></div>
+<div class="design-pattern-panel" role="tabpanel" id="design-panel-navegacao" aria-labelledby="design-tab-navegacao" hidden>
+<div class="design-pattern-context"><h3>Por onde o RH começa a navegar?</h3><p>Comparamos a posição dos acessos e o papel de cada área para entender onde o RH encontra as tarefas e como muda de empresa, produto ou seção.</p></div>
+<div class="design-pattern-grid executive-findings executive-findings-trio"><section class="executive-finding" aria-labelledby="design-navegacao-0"><h3 id="design-navegacao-0">Menu superior</h3><p>Os acessos às tarefas ficam na faixa superior do portal, como Pedidos, Colaboradores e Relatórios no Portal Ticket.</p><ul class="design-companies" role="list"><li><button class="design-company is-ticket is-incumbent" aria-label="Ticket Edenred, incumbente" type="button" aria-haspopup="dialog" data-design-note="Meus Pedidos, Colaboradores e Relatórios ficam na faixa superior do Portal RH." data-design-company="Ticket Edenred" data-design-source="Tutorial do Portal Ticket, pp. 6–8, 30–38 e 69–72" data-design-url=""><strong>Ticket Edenred</strong></button></li><li><button class="design-company is-incumbent" aria-label="Alelo, incumbente" type="button" aria-haspopup="dialog" data-design-note="O menu superior está documentado no Pré-Pagos. Esse recorte trata de um ambiente distinto do Sistema de Pedidos PME." data-design-company="Alelo" data-design-source="Sistema de Pedidos PME e Manual Pré-Pagos, pp. 76 e 91" data-design-url="https://www.alelo.com.br/content/dam/pre_pagos20/documentos/Manual_Portal_Pre-Pagos_2024.pdf#page=91"><strong>Alelo</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-navegacao-1"><h3 id="design-navegacao-1">Menu lateral</h3><p>A lateral reúne as entradas principais para áreas e tarefas. O topo pode abrigar acessos de apoio, como downloads.</p><ul class="design-companies" role="list"><li><button class="design-company is-insurgent" aria-label="Caju, insurgente" type="button" aria-haspopup="dialog" data-design-note="No recorte da ajuda, o menu lateral reúne as áreas do portal. Pedidos fica dentro de Benefícios e Premiações." data-design-company="Caju" data-design-source="Redesign do portal para RH e ajuda oficial da Caju" data-design-url="https://ajuda.caju.com.br/s/toparticles/article/Como-permitir-que-colaboradores-transferiram-saldo-entre-categorias"><strong>Caju</strong></button></li><li><button class="design-company is-insurgent" aria-label="Flash, insurgente" type="button" aria-haspopup="dialog" data-design-note="A lateral concentra os acessos aos produtos e à Central de Relatórios. O topo inclui a Central de Downloads." data-design-company="Flash" data-design-source="Demonstração e ajuda oficial da Plataforma Flash" data-design-url="https://faq.flashapp.com.br/kb/guide/pt-BR/como-acessar-a-central-de-relatorios-a3AMUUapf7/Steps/5130836"><strong>Flash</strong></button></li><li><button class="design-company is-insurgent" aria-label="iFood Benefícios, insurgente" type="button" aria-haspopup="dialog" data-design-note="Depois da seleção do CNPJ, o menu lateral dá acesso a Recargas e Relatórios." data-design-company="iFood Benefícios" data-design-source="Manual do Gestor do iFood Benefícios" data-design-url="https://marketing-assets-benefits.ifood.com.br/assets/referral-channel/manual_gestor.pdf"><strong>iFood Benefícios</strong></button></li><li><button class="design-company is-insurgent" aria-label="Swile, insurgente" type="button" aria-haspopup="dialog" data-design-note="O menu lateral agrupa as áreas. Pedidos e o relatório de pedidos ficam em Financeiro." data-design-company="Swile" data-design-source="Central de Ajuda da Dash RH" data-design-url="https://ajuda.swile.com.br/hc/pt-br/articles/23691106680983-Como-exportar-o-relat%C3%B3rio-dos-meus-pedidos-na-Dash-RH"><strong>Swile</strong></button></li></ul></section>
+<section class="executive-finding" aria-labelledby="design-navegacao-2"><h3 id="design-navegacao-2">Topo e lateral</h3><p>O topo abre o menu ou troca o contexto de trabalho, enquanto a lateral reúne as tarefas disponíveis naquele contexto.</p><ul class="design-companies" role="list"><li><button class="design-company is-incumbent" aria-label="VR, incumbente" type="button" aria-haspopup="dialog" data-design-note="Na amostra do SuperPortal, as abas no topo mudam o contexto da empresa. Benefícios reúne tarefas no menu lateral. O Vale-Transporte tem navegação própria." data-design-company="VR" data-design-source="Análise UX do SuperPortal VR e Central de Ajuda VR" data-design-url="https://materiais.vr.com.br/central-de-ajuda/beneficios-meus-pedidos-como-acompanhar-o-status-gerar-relatorios-e-gerenciar-seus-pedidos/"><strong>VR</strong></button></li><li><button class="design-company is-incumbent" aria-label="Pluxee, incumbente" type="button" aria-haspopup="dialog" data-design-note="O botão Menu fica no topo e abre um painel lateral com categorias de tarefas." data-design-company="Pluxee" data-design-source="Manual Pluxee Brasil para Clientes" data-design-url="https://www.pluxee.com.br/sites/g/files/jclxxe291/files/2024-10/MANUAL%20PLUXEE%20PARA%20CLIENTES.pdf"><strong>Pluxee</strong></button></li></ul></section></div></div>
+<dialog class="design-evidence" aria-labelledby="design-evidence-title">
+<form method="dialog"><button class="button" type="submit" autofocus>Fechar</button></form>
+<h3 id="design-evidence-title"></h3>
+<p class="design-evidence-note"></p>
+<p class="design-evidence-source"></p>
+<a class="design-evidence-link" hidden>Abrir fonte</a>
+</dialog>
+</section>
+<section class="slide cover chapter-cover" id="metodo" aria-labelledby="title-metodo">
+<div class="cover-content">
+<h2 id="title-metodo" tabindex="-1">Metodologia e processo</h2>
+<p class="lead">A equipe de Design da tribo de RH oferece estudos de benchmarking às áreas da Ticket Edenred. Entenda como o serviço funciona, quais critérios usamos neste estudo de benefícios corporativos e como solicitar uma pesquisa.</p>
+<div class="cover-extra cover-note">
+<p class="cover-note-label" id="previsto-metodo">Neste capítulo</p>
+<ul role="list" aria-labelledby="previsto-metodo">
+<li><a href="#processo-benchmark">Como funciona</a></li>
+<li><a href="#metodologia-estudo">Como este estudo foi feito</a></li>
+<li><a href="#solicitar-benchmark">Como solicitar</a></li>
+<li><a href="#responsaveis-projeto">Responsáveis pelo projeto</a></li>
+</ul>
+</div>
+</div>
+<div class="cover-art" aria-hidden="true"><svg class="cover-icon" viewBox="0 0 24 24" focusable="false"><use href="#icon-processo"/></svg></div>
+</section>
+
+<section class="slide executive-reading benchmark-service" id="processo-benchmark" aria-labelledby="title-processo-benchmark">
+<header class="slide-header">
+<h2 id="title-processo-benchmark" tabindex="-1">Como funciona um estudo de benchmarking?</h2>
+<p class="lead">A equipe de Design da tribo de RH passa a oferecer estudos de benchmarking às áreas da Ticket Edenred. O serviço ajuda a entender o que o mercado faz e a usar essas referências nas decisões de cada área.</p>
+</header>
+<ol class="executive-findings executive-findings-trio benchmark-flow" role="list">
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">1</span><div><h3>Entrada da demanda</h3><p>Design entende a necessidade da área em uma conversa inicial e registra a demanda no backlog. A equipe também registra oportunidades que identifica.</p></div></li>
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">2</span><div><h3>Priorização</h3><p>Design avalia a relevância da demanda e a capacidade do time. A direção valida quais estudos entram no próximo ciclo.</p></div></li>
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">3</span><div><h3>Definição do estudo</h3><p>Design e a área solicitante alinham a decisão a apoiar e as perguntas que a pesquisa deve responder.</p></div></li>
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">4</span><div><h3>Planejamento da pesquisa</h3><p>Design define o recorte, os critérios de comparação, as fontes e os métodos de coleta.</p></div></li>
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">5</span><div><h3>Coleta e análise</h3><p>Design compara as evidências de mercado e registra achados, hipóteses e pontos que ainda precisam de confirmação.</p></div></li>
+<li class="executive-finding"><span class="benchmark-step" aria-hidden="true">6</span><div><h3>Entrega dos resultados</h3><p>As áreas envolvidas recebem a análise documentada e discutem como os achados podem orientar a decisão.</p></div></li>
+</ol>
+<aside class="note decision"><p><strong>A realização do estudo depende da priorização.</strong> As demandas que ficarem fora do próximo ciclo podem ser reavaliadas em rodadas futuras.</p></aside>
+<section class="benchmark-brief" aria-labelledby="benchmark-scope-title">
+<h3 id="benchmark-scope-title">O que o serviço pode investigar</h3>
+<dl class="executive-findings executive-findings-trio">
+<div class="executive-finding"><dt>Estratégia de mercado</dt><dd>Como as empresas se posicionam, quais públicos atendem e que soluções oferecem?</dd></div>
+<div class="executive-finding"><dt>Capacidades e funcionalidades</dt><dd>O que cada solução permite fazer e em quais condições?</dd></div>
+<div class="executive-finding"><dt>Experiência e design</dt><dd>Como as empresas organizam suas jornadas e interfaces para apoiar as tarefas dos usuários?</dd></div>
+</dl>
+</section>
+<p class="note">O serviço também pode apoiar projetos específicos. A equipe de Design e a área interessada definem juntas o recorte do estudo a partir da pergunta que querem responder e da decisão que precisam tomar.</p>
+<div class="benchmark-actions"><a class="button primary" href="#solicitar-benchmark">Como solicitar um estudo</a></div>
+</section>
+
+<section class="slide executive-reading benchmark-service" id="metodologia-estudo" aria-labelledby="title-metodologia-estudo">
+<header class="slide-header">
+<h2 id="title-metodologia-estudo" tabindex="-1">Como este estudo foi feito</h2>
+<p class="lead">Comparamos oito empresas no Brasil para entender o que elas oferecem, onde a Ticket Edenred se posiciona e quais diferenças podem orientar decisões de Produto e Design.</p>
+</header>
+<section class="benchmark-brief" aria-labelledby="method-study-criteria">
+<h3 id="method-study-criteria">O que comparamos</h3>
+<dl class="executive-findings executive-findings-trio">
+<div class="executive-finding"><dt>Posicionamento e portfólio</dt><dd>Usamos páginas públicas e materiais comerciais para identificar a promessa que cada marca mais enfatiza e as ofertas documentadas em benefícios, mobilidade, sistemas de RH e despesas.</dd></div>
+<div class="executive-finding"><dt>Funcionalidades</dt><dd>Comparamos o que é possível fazer em cada solução e em quais condições. As matrizes registram disponibilidade, limitações, ausência documentada e casos que ainda precisam de confirmação.</dd></div>
+<div class="executive-finding"><dt>Experiência</dt><dd>Comparamos tarefas equivalentes nas telas e nos fluxos documentados, com foco na solução de benefícios e na jornada do primeiro pedido. O recorte inclui contratação, acesso e rotinas de operação no portal.</dd></div>
+</dl>
+</section>
+<aside class="note interpretation-note">
+<p><strong>Como ler as evidências.</strong> A cobertura varia por empresa, produto e condição de acesso. Quando uma fonte não permite confirmar, o item segue como não identificado ou a validar. Os fluxos mostram o que foi observado. O efeito sobre esforço, autonomia e conclusão das tarefas ainda precisa ser verificado com usuários.</p>
+</aside>
+<details class="evidence-details">
+<summary>Ver escopo, critérios detalhados e evidências</summary>
+<div class="evidence-details-content">
+<ul>
+<li><a href="#escopo-estudo">Empresas, período e jornadas documentadas no Figma</a></li>
+<li><a href="#executiva-capacidade">Critérios da avaliação de capacidade de entrega</a></li>
+<li><a href="#comparativo-beneficios">Matrizes de funcionalidades</a> e <a href="#jornada-de-pedido">comparação da jornada de pedido</a></li>
+</ul>
+</div>
+</details>
+</section>
+
+<section class="slide executive-reading benchmark-service" id="solicitar-benchmark" aria-labelledby="title-solicitar-benchmark">
+<header class="slide-header">
+<h2 id="title-solicitar-benchmark" tabindex="-1">Como solicitar um benchmark?</h2>
+<p class="lead">Para entender melhor como o serviço funciona ou solicitar um estudo, entre em contato com alguém da <strong>equipe de Design da tribo de RH</strong>. O primeiro passo é uma conversa sobre o que sua área precisa entender.</p>
+</header>
+<section class="benchmark-brief" aria-labelledby="benchmark-conversation-title">
+<h3 id="benchmark-conversation-title">O que vamos entender na primeira conversa</h3>
+<dl class="executive-findings executive-findings-trio">
+<div class="executive-finding"><dt>Contexto da área</dt><dd>Qual situação ou projeto motivou a conversa? Existe algum prazo ou marco que precisamos considerar?</dd></div>
+<div class="executive-finding"><dt>Pergunta a investigar</dt><dd>O que a área quer entender, comparar ou aprofundar?</dd></div>
+<div class="executive-finding"><dt>Decisão a apoiar</dt><dd>Que escolha a área espera fazer com o resultado do estudo?</dd></div>
+</dl>
+</section>
+<p class="note">Depois da conversa, Design registra a demanda para priorização. Se o estudo entrar no ciclo, a equipe e a área solicitante definem o escopo da pesquisa.</p>
+<p class="sources">Benchmark de benefícios corporativos, apresentação de referência, pp. 63–65.</p>
+</section>
+
+<section class="slide" id="responsaveis-projeto" aria-labelledby="title-responsaveis-projeto">
+<header class="slide-header">
+<h2 id="title-responsaveis-projeto" tabindex="-1">Responsáveis pelo projeto</h2>
+<p class="lead">O estudo foi desenvolvido por designers da tribo de RH.</p>
+</header>
+<ul class="project-team" role="list">
+<li>
+<img src="equipe/gabriela-zillig.jpg" alt="" width="96" height="96" loading="lazy">
+<span>Gabriela Zillig</span>
+</li>
+<li>
+<img src="equipe/bruno-soranzo.jpg" alt="" width="96" height="96" loading="lazy">
+<span>Bruno Soranzo</span>
+</li>
+<li>
+<img src="equipe/guilherme-correa.jpg" alt="" width="96" height="96" loading="lazy">
+<span>Guilherme Corrêa</span>
+</li>
+<li>
+<img src="equipe/sabio-lopes.jpg" alt="" width="96" height="96" loading="lazy">
+<span>Sabio Lopez</span>
+</li>
+<li class="project-team-coordination">
+<img src="equipe/karen-ramalho.jpg" alt="" width="96" height="96" loading="lazy">
+<span>Karen Ramalho <small class="project-team-role">Coordenação</small></span>
+</li>
+</ul>
+</section>
+    </div>
+    <nav class="controls" aria-label="Avançar ou voltar">
+      <button type="button" class="button" id="previous">Anterior</button>
+      <p id="position" aria-live="polite"></p>
+      <button type="button" class="button" id="next">Próxima</button>
+    </nav>
+  </main>
+</div>
+</body>
+</html>
